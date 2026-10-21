@@ -1,5 +1,5 @@
 Fitter report for DigitalMiniProject
-Wed Oct 21 14:35:17 2026
+Wed Oct 21 15:12:55 2026
 Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 
 
@@ -66,15 +66,15 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Fitter Summary                                                                   ;
 +------------------------------------+---------------------------------------------+
-; Fitter Status                      ; Successful - Wed Oct 21 14:35:17 2026       ;
+; Fitter Status                      ; Successful - Wed Oct 21 15:12:55 2026       ;
 ; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
 ; Revision Name                      ; DigitalMiniProject                          ;
 ; Top-level Entity Name              ; DigitalMiniProject                          ;
 ; Family                             ; MAX 10                                      ;
 ; Device                             ; 10M50DAF484C7G                              ;
 ; Timing Models                      ; Final                                       ;
-; Total logic elements               ; 4,053 / 49,760 ( 8 % )                      ;
-;     Total combinational functions  ; 4,041 / 49,760 ( 8 % )                      ;
+; Total logic elements               ; 4,059 / 49,760 ( 8 % )                      ;
+;     Total combinational functions  ; 4,048 / 49,760 ( 8 % )                      ;
 ;     Dedicated logic registers      ; 71 / 49,760 ( < 1 % )                       ;
 ; Total registers                    ; 71                                          ;
 ; Total pins                         ; 62 / 360 ( 17 % )                           ;
@@ -152,19 +152,19 @@ https://fpgasoftware.intel.com/eula.
 ; Number detected on machine ; 20          ;
 ; Maximum allowed            ; 14          ;
 ;                            ;             ;
-; Average used               ; 1.50        ;
+; Average used               ; 1.53        ;
 ; Maximum used               ; 14          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   4.1%      ;
-;     Processor 3            ;   4.0%      ;
-;     Processor 4            ;   3.9%      ;
-;     Processor 5            ;   3.9%      ;
-;     Processor 6            ;   3.9%      ;
-;     Processor 7            ;   3.9%      ;
-;     Processor 8            ;   3.9%      ;
-;     Processors 9-14        ;   3.8%      ;
+;     Processor 2            ;   4.3%      ;
+;     Processor 3            ;   4.2%      ;
+;     Processor 4            ;   4.2%      ;
+;     Processor 5            ;   4.1%      ;
+;     Processor 6            ;   4.1%      ;
+;     Processor 7            ;   4.1%      ;
+;     Processor 8            ;   4.1%      ;
+;     Processors 9-14        ;   4.1%      ;
 +----------------------------+-------------+
 
 
@@ -174,8 +174,8 @@ https://fpgasoftware.intel.com/eula.
 ; Type                ; Total [A + B]       ; From Design Partitions [A] ; From Rapid Recompile [B] ;
 +---------------------+---------------------+----------------------------+--------------------------+
 ; Placement (by node) ;                     ;                            ;                          ;
-;     -- Requested    ; 0.00 % ( 0 / 4256 ) ; 0.00 % ( 0 / 4256 )        ; 0.00 % ( 0 / 4256 )      ;
-;     -- Achieved     ; 0.00 % ( 0 / 4256 ) ; 0.00 % ( 0 / 4256 )        ; 0.00 % ( 0 / 4256 )      ;
+;     -- Requested    ; 0.00 % ( 0 / 4263 ) ; 0.00 % ( 0 / 4263 )        ; 0.00 % ( 0 / 4263 )      ;
+;     -- Achieved     ; 0.00 % ( 0 / 4263 ) ; 0.00 % ( 0 / 4263 )        ; 0.00 % ( 0 / 4263 )      ;
 ;                     ;                     ;                            ;                          ;
 ; Routing (by net)    ;                     ;                            ;                          ;
 ;     -- Requested    ; 0.00 % ( 0 / 0 )    ; 0.00 % ( 0 / 0 )           ; 0.00 % ( 0 / 0 )         ;
@@ -198,7 +198,7 @@ https://fpgasoftware.intel.com/eula.
 +--------------------------------+-----------------------+-------------------------+-------------------+---------------------+-------+
 ; Partition Name                 ; Preservation Achieved ; Preservation Level Used ; Netlist Type Used ; Preservation Method ; Notes ;
 +--------------------------------+-----------------------+-------------------------+-------------------+---------------------+-------+
-; Top                            ; 0.00 % ( 0 / 4240 )   ; N/A                     ; Source File       ; N/A                 ;       ;
+; Top                            ; 0.00 % ( 0 / 4247 )   ; N/A                     ; Source File       ; N/A                 ;       ;
 ; hard_block:auto_generated_inst ; 0.00 % ( 0 / 16 )     ; N/A                     ; Source File       ; N/A                 ;       ;
 +--------------------------------+-----------------------+-------------------------+-------------------+---------------------+-------+
 
@@ -214,26 +214,26 @@ The pin-out file can be found in C:/Users/User/LogicDesignOfDigitalSystem-MiniPr
 +---------------------------------------------+------------------------+
 ; Resource                                    ; Usage                  ;
 +---------------------------------------------+------------------------+
-; Total logic elements                        ; 4,053 / 49,760 ( 8 % ) ;
-;     -- Combinational with no register       ; 3982                   ;
-;     -- Register only                        ; 12                     ;
-;     -- Combinational with a register        ; 59                     ;
+; Total logic elements                        ; 4,059 / 49,760 ( 8 % ) ;
+;     -- Combinational with no register       ; 3988                   ;
+;     -- Register only                        ; 11                     ;
+;     -- Combinational with a register        ; 60                     ;
 ;                                             ;                        ;
 ; Logic element usage by number of LUT inputs ;                        ;
-;     -- 4 input functions                    ; 1308                   ;
-;     -- 3 input functions                    ; 1346                   ;
-;     -- <=2 input functions                  ; 1387                   ;
-;     -- Register only                        ; 12                     ;
+;     -- 4 input functions                    ; 1315                   ;
+;     -- 3 input functions                    ; 1372                   ;
+;     -- <=2 input functions                  ; 1361                   ;
+;     -- Register only                        ; 11                     ;
 ;                                             ;                        ;
 ; Logic elements by mode                      ;                        ;
-;     -- normal mode                          ; 2738                   ;
+;     -- normal mode                          ; 2745                   ;
 ;     -- arithmetic mode                      ; 1303                   ;
 ;                                             ;                        ;
 ; Total registers*                            ; 71 / 51,509 ( < 1 % )  ;
 ;     -- Dedicated logic registers            ; 71 / 49,760 ( < 1 % )  ;
 ;     -- I/O registers                        ; 0 / 1,749 ( 0 % )      ;
 ;                                             ;                        ;
-; Total LABs:  partially or completely used   ; 293 / 3,110 ( 9 % )    ;
+; Total LABs:  partially or completely used   ; 296 / 3,110 ( 10 % )   ;
 ; Virtual pins                                ; 0                      ;
 ; I/O pins                                    ; 62 / 360 ( 17 % )      ;
 ;     -- Clock pins                           ; 1 / 8 ( 13 % )         ;
@@ -253,12 +253,12 @@ The pin-out file can be found in C:/Users/User/LogicDesignOfDigitalSystem-MiniPr
 ; Remote update blocks                        ; 0 / 1 ( 0 % )          ;
 ; Oscillator blocks                           ; 0 / 1 ( 0 % )          ;
 ; Impedance control blocks                    ; 0 / 1 ( 0 % )          ;
-; Average interconnect usage (total/H/V)      ; 1.6% / 1.5% / 1.9%     ;
-; Peak interconnect usage (total/H/V)         ; 14.4% / 14.4% / 14.4%  ;
+; Average interconnect usage (total/H/V)      ; 1.8% / 1.6% / 2.0%     ;
+; Peak interconnect usage (total/H/V)         ; 20.8% / 20.4% / 21.4%  ;
 ; Maximum fan-out                             ; 71                     ;
 ; Highest non-global fan-out                  ; 71                     ;
-; Total fan-out                               ; 12162                  ;
-; Average fan-out                             ; 2.85                   ;
+; Total fan-out                               ; 12215                  ;
+; Average fan-out                             ; 2.86                   ;
 +---------------------------------------------+------------------------+
 *  Register count does not include registers inside RAM blocks or DSP blocks.
 
@@ -271,26 +271,26 @@ The pin-out file can be found in C:/Users/User/LogicDesignOfDigitalSystem-MiniPr
 +---------------------------------------------+----------------------+--------------------------------+
 ; Difficulty Clustering Region                ; Low                  ; Low                            ;
 ;                                             ;                      ;                                ;
-; Total logic elements                        ; 4053 / 49760 ( 8 % ) ; 0 / 49760 ( 0 % )              ;
-;     -- Combinational with no register       ; 3982                 ; 0                              ;
-;     -- Register only                        ; 12                   ; 0                              ;
-;     -- Combinational with a register        ; 59                   ; 0                              ;
+; Total logic elements                        ; 4059 / 49760 ( 8 % ) ; 0 / 49760 ( 0 % )              ;
+;     -- Combinational with no register       ; 3988                 ; 0                              ;
+;     -- Register only                        ; 11                   ; 0                              ;
+;     -- Combinational with a register        ; 60                   ; 0                              ;
 ;                                             ;                      ;                                ;
 ; Logic element usage by number of LUT inputs ;                      ;                                ;
-;     -- 4 input functions                    ; 1308                 ; 0                              ;
-;     -- 3 input functions                    ; 1346                 ; 0                              ;
-;     -- <=2 input functions                  ; 1387                 ; 0                              ;
-;     -- Register only                        ; 12                   ; 0                              ;
+;     -- 4 input functions                    ; 1315                 ; 0                              ;
+;     -- 3 input functions                    ; 1372                 ; 0                              ;
+;     -- <=2 input functions                  ; 1361                 ; 0                              ;
+;     -- Register only                        ; 11                   ; 0                              ;
 ;                                             ;                      ;                                ;
 ; Logic elements by mode                      ;                      ;                                ;
-;     -- normal mode                          ; 2738                 ; 0                              ;
+;     -- normal mode                          ; 2745                 ; 0                              ;
 ;     -- arithmetic mode                      ; 1303                 ; 0                              ;
 ;                                             ;                      ;                                ;
 ; Total registers                             ; 71                   ; 0                              ;
 ;     -- Dedicated logic registers            ; 71 / 49760 ( < 1 % ) ; 0 / 49760 ( 0 % )              ;
 ;     -- I/O registers                        ; 0                    ; 0                              ;
 ;                                             ;                      ;                                ;
-; Total LABs:  partially or completely used   ; 293 / 3110 ( 9 % )   ; 0 / 3110 ( 0 % )               ;
+; Total LABs:  partially or completely used   ; 296 / 3110 ( 10 % )  ; 0 / 3110 ( 0 % )               ;
 ;                                             ;                      ;                                ;
 ; Virtual pins                                ; 0                    ; 0                              ;
 ; I/O pins                                    ; 62                   ; 0                              ;
@@ -308,8 +308,8 @@ The pin-out file can be found in C:/Users/User/LogicDesignOfDigitalSystem-MiniPr
 ;     -- Registered Output Connections        ; 0                    ; 0                              ;
 ;                                             ;                      ;                                ;
 ; Internal Connections                        ;                      ;                                ;
-;     -- Total Connections                    ; 12168                ; 8                              ;
-;     -- Registered Connections               ; 705                  ; 0                              ;
+;     -- Total Connections                    ; 12221                ; 8                              ;
+;     -- Registered Connections               ; 704                  ; 0                              ;
 ;                                             ;                      ;                                ;
 ; External Connections                        ;                      ;                                ;
 ;     -- Top                                  ; 0                    ; 0                              ;
@@ -1002,19 +1002,19 @@ Note: Pin directions (input, output or bidir) are based on device operating in u
 +---------------------------------------------+-------------+---------------------------+---------------+-------------+------+------------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
 ; Compilation Hierarchy Node                  ; Logic Cells ; Dedicated Logic Registers ; I/O Registers ; Memory Bits ; M9Ks ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; LUT-Only LCs ; Register-Only LCs ; LUT/Register LCs ; ADC blocks ; Full Hierarchy Name                                                                                                                          ; Entity Name               ; Library Name ;
 +---------------------------------------------+-------------+---------------------------+---------------+-------------+------+------------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
-; |DigitalMiniProject                         ; 4053 (1)    ; 71 (0)                    ; 0 (0)         ; 0           ; 0    ; 1          ; 0            ; 0       ; 0         ; 62   ; 0            ; 3982 (1)     ; 12 (0)            ; 59 (0)           ; 0          ; |DigitalMiniProject                                                                                                                          ; DigitalMiniProject        ; work         ;
-;    |Display_Controller:inst2|               ; 3331 (658)  ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 3313 (641)   ; 0 (0)             ; 18 (17)          ; 0          ; |DigitalMiniProject|Display_Controller:inst2                                                                                                 ; Display_Controller        ; work         ;
-;       |lpm_divide:Div0|                     ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 115 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_gbo:auto_generated|    ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 115 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
-;             |abs_divider_lbg:divider|       ; 115 (12)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 115 (12)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
+; |DigitalMiniProject                         ; 4059 (1)    ; 71 (0)                    ; 0 (0)         ; 0           ; 0    ; 1          ; 0            ; 0       ; 0         ; 62   ; 0            ; 3988 (1)     ; 11 (0)            ; 60 (0)           ; 0          ; |DigitalMiniProject                                                                                                                          ; DigitalMiniProject        ; work         ;
+;    |Display_Controller:inst2|               ; 3341 (659)  ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 3320 (640)   ; 0 (0)             ; 21 (19)          ; 0          ; |DigitalMiniProject|Display_Controller:inst2                                                                                                 ; Display_Controller        ; work         ;
+;       |lpm_divide:Div0|                     ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 114 (0)      ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_gbo:auto_generated|    ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 114 (0)      ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
+;             |abs_divider_lbg:divider|       ; 115 (12)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 114 (11)     ; 0 (0)             ; 1 (1)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
 ;                |alt_u_div_uhe:divider|      ; 103 (103)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 103 (103)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider|alt_u_div_uhe:divider     ; alt_u_div_uhe             ; work         ;
 ;       |lpm_divide:Div1|                     ; 140 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_dbo:auto_generated|    ; 140 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
 ;             |abs_divider_ibg:divider|       ; 140 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider                           ; abs_divider_ibg           ; work         ;
 ;                |alt_u_div_ohe:divider|      ; 116 (116)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 116 (116)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider|alt_u_div_ohe:divider     ; alt_u_div_ohe             ; work         ;
-;       |lpm_divide:Div2|                     ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 114 (0)      ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_gbo:auto_generated|    ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 114 (0)      ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
-;             |abs_divider_lbg:divider|       ; 115 (12)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 114 (11)     ; 0 (0)             ; 1 (1)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
+;       |lpm_divide:Div2|                     ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 115 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_gbo:auto_generated|    ; 115 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 115 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
+;             |abs_divider_lbg:divider|       ; 115 (12)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 115 (12)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
 ;                |alt_u_div_uhe:divider|      ; 103 (103)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 103 (103)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider|alt_u_div_uhe:divider     ; alt_u_div_uhe             ; work         ;
 ;       |lpm_divide:Div3|                     ; 140 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div3                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_dbo:auto_generated|    ; 140 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div3|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
@@ -1036,26 +1036,26 @@ Note: Pin directions (input, output or bidir) are based on device operating in u
 ;          |lpm_divide_dbo:auto_generated|    ; 140 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
 ;             |abs_divider_ibg:divider|       ; 140 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 140 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider                           ; abs_divider_ibg           ; work         ;
 ;                |alt_u_div_ohe:divider|      ; 116 (116)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 116 (116)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider|alt_u_div_ohe:divider     ; alt_u_div_ohe             ; work         ;
-;       |lpm_divide:Mod0|                     ; 239 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 239 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 239 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;       |lpm_divide:Mod0|                     ; 242 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 242 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 242 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 242 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 242 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 242 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 204 (204)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 204 (204)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 11 (11)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 11 (11)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 14 (14)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
 ;       |lpm_divide:Mod1|                     ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_u4o:auto_generated|    ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
 ;             |abs_divider_0dg:divider|       ; 241 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 203 (203)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 203 (203)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
 ;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 14 (14)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;       |lpm_divide:Mod2|                     ; 242 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 242 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 242 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 242 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 242 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 242 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;       |lpm_divide:Mod2|                     ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 204 (204)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 204 (204)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 14 (14)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;       |lpm_divide:Mod3|                     ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 241 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 13 (13)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 13 (13)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod3|                     ; 244 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 243 (0)      ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 244 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 243 (0)      ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 244 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 243 (23)     ; 0 (0)             ; 1 (1)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 203 (203)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 203 (203)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 14 (14)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 17 (17)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 17 (17)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
 ;       |lpm_divide:Mod4|                     ; 151 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 151 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_4nl:auto_generated|    ; 151 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 151 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated                                                   ; lpm_divide_4nl            ; work         ;
 ;             |sign_div_unsign_3nh:divider|   ; 151 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 151 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider                       ; sign_div_unsign_3nh       ; work         ;
@@ -1064,20 +1064,20 @@ Note: Pin directions (input, output or bidir) are based on device operating in u
 ;          |lpm_divide_4nl:auto_generated|    ; 150 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 150 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated                                                   ; lpm_divide_4nl            ; work         ;
 ;             |sign_div_unsign_3nh:divider|   ; 150 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 150 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider                       ; sign_div_unsign_3nh       ; work         ;
 ;                |alt_u_div_gke:divider|      ; 150 (150)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 150 (150)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider|alt_u_div_gke:divider ; alt_u_div_gke             ; work         ;
-;       |lpm_divide:Mod6|                     ; 239 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 239 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 239 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;       |lpm_divide:Mod6|                     ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 204 (204)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 204 (204)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 11 (11)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 11 (11)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;       |lpm_divide:Mod7|                     ; 239 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 239 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 239 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 239 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 13 (13)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 13 (13)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod7|                     ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (0)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)    ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 241 (24)     ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 203 (203)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 203 (203)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 12 (12)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 12 (12)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 14 (14)      ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
 ;    |Input_State_Register:inst|              ; 57 (57)     ; 48 (48)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 9 (9)        ; 4 (4)             ; 44 (44)          ; 0          ; |DigitalMiniProject|Input_State_Register:inst                                                                                                ; Input_State_Register      ; work         ;
-;    |Operation_Controller:inst1|             ; 705 (123)   ; 23 (23)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 659 (99)     ; 8 (8)             ; 38 (16)          ; 0          ; |DigitalMiniProject|Operation_Controller:inst1                                                                                               ; Operation_Controller      ; work         ;
-;       |Adder_Subtractor:U_ADD_SUB|          ; 18 (1)      ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 17 (1)       ; 0 (0)             ; 1 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB                                                                    ; Adder_Subtractor          ; work         ;
-;          |Full_Adder:\gen_full_adders:0:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 1 (1)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:0:FA                                   ; Full_Adder                ; work         ;
+;    |Operation_Controller:inst1|             ; 703 (115)   ; 23 (23)                   ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 658 (92)     ; 7 (7)             ; 38 (16)          ; 0          ; |DigitalMiniProject|Operation_Controller:inst1                                                                                               ; Operation_Controller      ; work         ;
+;       |Adder_Subtractor:U_ADD_SUB|          ; 18 (1)      ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 18 (1)       ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB                                                                    ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:0:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:0:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:1:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:1:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:2:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:2:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:3:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:3:FA                                   ; Full_Adder                ; work         ;
@@ -1086,17 +1086,19 @@ Note: Pin directions (input, output or bidir) are based on device operating in u
 ;          |Full_Adder:\gen_full_adders:6:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:6:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:7:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:7:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:8:FA                                   ; Full_Adder                ; work         ;
-;       |Adder_Subtractor:U_NEG_PRODUCT|      ; 4 (0)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT                                                                ; Adder_Subtractor          ; work         ;
+;       |Adder_Subtractor:U_NEG_PRODUCT|      ; 5 (0)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 5 (0)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT                                                                ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:3:FA                               ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:4:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:4:FA                               ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:6:FA                               ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:8:FA                               ; Full_Adder                ; work         ;
-;       |Adder_Subtractor:U_NEG_Q|            ; 9 (0)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 9 (0)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q                                                                      ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:9:FA                               ; Full_Adder                ; work         ;
+;       |Adder_Subtractor:U_NEG_Q|            ; 11 (0)      ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 11 (0)       ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q                                                                      ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:3:FA                                     ; Full_Adder                ; work         ;
-;          |Full_Adder:\gen_full_adders:4:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:4:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:4:FA| ; 3 (3)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:4:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:5:FA| ; 3 (3)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:5:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:6:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 2 (2)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 2 (2)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:8:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:9:FA                                     ; Full_Adder                ; work         ;
 ;       |Adder_Subtractor:U_NEG_R|            ; 9 (0)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 9 (0)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R                                                                      ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:1:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:1:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:2:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:2:FA                                     ; Full_Adder                ; work         ;
@@ -1107,10 +1109,10 @@ Note: Pin directions (input, output or bidir) are based on device operating in u
 ;          |Full_Adder:\gen_full_adders:7:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:7:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:8:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 1 (1)        ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:9:FA                                     ; Full_Adder                ; work         ;
-;       |Binary_Division_Top:U_DIV|           ; 344 (4)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 323 (4)      ; 0 (0)             ; 21 (0)           ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV                                                                     ; Binary_Division_Top       ; work         ;
-;          |Binary_Division:U_Div|            ; 302 (302)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 300 (300)    ; 0 (0)             ; 2 (2)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div                                               ; Binary_Division           ; work         ;
-;          |Magnitude_and_Sign:U_A|           ; 19 (19)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 11 (11)      ; 0 (0)             ; 8 (8)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_A                                              ; Magnitude_and_Sign        ; work         ;
-;          |Magnitude_and_Sign:U_B|           ; 19 (19)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 8 (8)        ; 0 (0)             ; 11 (11)          ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_B                                              ; Magnitude_and_Sign        ; work         ;
+;       |Binary_Division_Top:U_DIV|           ; 347 (4)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 325 (4)      ; 0 (0)             ; 22 (0)           ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV                                                                     ; Binary_Division_Top       ; work         ;
+;          |Binary_Division:U_Div|            ; 305 (305)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 304 (304)    ; 0 (0)             ; 1 (1)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div                                               ; Binary_Division           ; work         ;
+;          |Magnitude_and_Sign:U_A|           ; 19 (19)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 8 (8)        ; 0 (0)             ; 11 (11)          ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_A                                              ; Magnitude_and_Sign        ; work         ;
+;          |Magnitude_and_Sign:U_B|           ; 19 (19)     ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 9 (9)        ; 0 (0)             ; 10 (10)          ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_B                                              ; Magnitude_and_Sign        ; work         ;
 ;       |Multiplication_Calculator:U_MULT|    ; 198 (198)   ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 198 (198)    ; 0 (0)             ; 0 (0)            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Multiplication_Calculator:U_MULT                                                              ; Multiplication_Calculator ; work         ;
 +---------------------------------------------+-------------+---------------------------+---------------+-------------+------+------------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
@@ -1172,17 +1174,17 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; HEX5[0] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
 ; CLK     ; Input    ; (0) 0 ps      ; --            ; --                    ; --  ; --   ;
 ; RESET   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
-; SW[1]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
-; SW[0]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
 ; START   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
-; SW[9]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
-; SW[8]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
+; SW[9]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
+; SW[8]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
 ; SW[7]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
-; SW[6]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
-; SW[5]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
-; SW[4]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
+; SW[6]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
+; SW[5]   ; Input    ; --            ; (6) 868 ps    ; --                    ; --  ; --   ;
+; SW[4]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
 ; SW[3]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
 ; SW[2]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
+; SW[1]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
+; SW[0]   ; Input    ; (6) 868 ps    ; --            ; --                    ; --  ; --   ;
 +---------+----------+---------------+---------------+-----------------------+-----+------+
 
 
@@ -1231,96 +1233,96 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ;      - Input_State_Register:inst|state_reg[1]            ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|state_reg[2]            ; 0                 ; 6       ;
 ;      - Operation_Controller:inst1|rem_reg[9]             ; 0                 ; 6       ;
-;      - Operation_Controller:inst1|rem_reg[8]             ; 0                 ; 6       ;
-;      - Operation_Controller:inst1|rem_reg[7]             ; 0                 ; 6       ;
-;      - Operation_Controller:inst1|rem_reg[6]             ; 0                 ; 6       ;
-;      - Operation_Controller:inst1|rem_reg[5]             ; 0                 ; 6       ;
-;      - Operation_Controller:inst1|rem_reg[4]             ; 0                 ; 6       ;
-;      - Operation_Controller:inst1|rem_reg[3]             ; 0                 ; 6       ;
 ;      - Operation_Controller:inst1|rem_reg[2]             ; 0                 ; 6       ;
+;      - Operation_Controller:inst1|rem_reg[3]             ; 0                 ; 6       ;
+;      - Operation_Controller:inst1|rem_reg[4]             ; 0                 ; 6       ;
+;      - Operation_Controller:inst1|rem_reg[5]             ; 0                 ; 6       ;
+;      - Operation_Controller:inst1|rem_reg[6]             ; 0                 ; 6       ;
+;      - Operation_Controller:inst1|rem_reg[7]             ; 0                 ; 6       ;
+;      - Operation_Controller:inst1|rem_reg[8]             ; 0                 ; 6       ;
 ;      - Operation_Controller:inst1|rem_reg[1]             ; 0                 ; 6       ;
 ;      - Operation_Controller:inst1|done_reg               ; 0                 ; 6       ;
 ;      - Operation_Controller:inst1|calculated             ; 0                 ; 6       ;
-;      - Input_State_Register:inst|mode_saved_reg[1]       ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[9]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[9]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|mode_saved_reg[0]       ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[8]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[8]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[7]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[7]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[6]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[6]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[5]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[5]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[4]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[4]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[3]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[3]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[2]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[2]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[0]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[0]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[1]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[1]          ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|start_prev              ; 0                 ; 6       ;
-; SW[1]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|mode_temp_reg[1]        ; 1                 ; 6       ;
-;      - Input_State_Register:inst|a_temp_reg[1]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[1]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[1]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[1]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|mode_saved_reg[1]       ; 1                 ; 6       ;
-; SW[0]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|a_temp_reg[0]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[0]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[0]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[0]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|mode_saved_reg[0]       ; 1                 ; 6       ;
-;      - Input_State_Register:inst|mode_temp_reg[0]~feeder ; 1                 ; 6       ;
+;      - Input_State_Register:inst|mode_saved_reg[1]       ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[0]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[9]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[8]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[7]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[6]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[5]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[4]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[3]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[2]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[1]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[0]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[1]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[9]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[2]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[3]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[4]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[5]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[6]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[7]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[8]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|mode_saved_reg[0]       ; 0                 ; 6       ;
 ; START                                                    ;                   ;         ;
 ;      - Input_State_Register:inst|process_0~0             ; 1                 ; 6       ;
 ;      - Input_State_Register:inst|start_prev~0            ; 1                 ; 6       ;
 ; SW[9]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|a_temp_reg[9]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[9]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[9]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[9]          ; 1                 ; 6       ;
+;      - Input_State_Register:inst|a_temp_reg[9]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[9]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[9]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[9]~feeder    ; 0                 ; 6       ;
 ; SW[8]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|a_temp_reg[8]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[8]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[8]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[8]          ; 1                 ; 6       ;
+;      - Input_State_Register:inst|a_temp_reg[8]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[8]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[8]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[8]          ; 0                 ; 6       ;
 ; SW[7]                                                    ;                   ;         ;
 ;      - Input_State_Register:inst|a_temp_reg[7]           ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|b_temp_reg[7]           ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[7]          ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|a_saved_reg[7]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[7]          ; 0                 ; 6       ;
 ; SW[6]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|a_temp_reg[6]           ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[6]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[6]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[6]~feeder    ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_temp_reg[6]           ; 1                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[6]           ; 1                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[6]          ; 1                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[6]          ; 1                 ; 6       ;
 ; SW[5]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|a_temp_reg[5]           ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[5]           ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[5]          ; 0                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[5]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_temp_reg[5]           ; 1                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[5]           ; 1                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[5]          ; 1                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[5]          ; 1                 ; 6       ;
 ; SW[4]                                                    ;                   ;         ;
-;      - Input_State_Register:inst|a_temp_reg[4]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_temp_reg[4]           ; 1                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[4]          ; 1                 ; 6       ;
-;      - Input_State_Register:inst|a_saved_reg[4]          ; 1                 ; 6       ;
+;      - Input_State_Register:inst|a_temp_reg[4]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[4]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[4]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[4]          ; 0                 ; 6       ;
 ; SW[3]                                                    ;                   ;         ;
 ;      - Input_State_Register:inst|a_temp_reg[3]           ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|b_temp_reg[3]           ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[3]          ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|a_saved_reg[3]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[3]          ; 0                 ; 6       ;
 ; SW[2]                                                    ;                   ;         ;
 ;      - Input_State_Register:inst|a_temp_reg[2]           ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|b_temp_reg[2]           ; 0                 ; 6       ;
-;      - Input_State_Register:inst|b_saved_reg[2]          ; 0                 ; 6       ;
 ;      - Input_State_Register:inst|a_saved_reg[2]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[2]          ; 0                 ; 6       ;
+; SW[1]                                                    ;                   ;         ;
+;      - Input_State_Register:inst|a_temp_reg[1]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[1]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[1]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[1]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|mode_saved_reg[1]       ; 0                 ; 6       ;
+;      - Input_State_Register:inst|mode_temp_reg[1]~feeder ; 0                 ; 6       ;
+; SW[0]                                                    ;                   ;         ;
+;      - Input_State_Register:inst|a_temp_reg[0]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_temp_reg[0]           ; 0                 ; 6       ;
+;      - Input_State_Register:inst|a_saved_reg[0]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|b_saved_reg[0]          ; 0                 ; 6       ;
+;      - Input_State_Register:inst|mode_saved_reg[0]       ; 0                 ; 6       ;
+;      - Input_State_Register:inst|mode_temp_reg[0]~feeder ; 0                 ; 6       ;
 +----------------------------------------------------------+-------------------+---------+
 
 
@@ -1330,16 +1332,16 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; Name                                          ; Location           ; Fan-Out ; Usage        ; Global ; Global Resource Used ; Global Line Name ; Enable Signal Source Name ;
 +-----------------------------------------------+--------------------+---------+--------------+--------+----------------------+------------------+---------------------------+
 ; CLK                                           ; PIN_P11            ; 71      ; Clock        ; yes    ; Global Clock         ; GCLK19           ; --                        ;
-; Display_Controller:inst2|Mux12~6              ; LCCOMB_X49_Y31_N16 ; 16      ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Input_State_Register:inst|Equal0~3            ; LCCOMB_X51_Y35_N28 ; 3       ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Input_State_Register:inst|Equal0~4            ; LCCOMB_X49_Y33_N20 ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Input_State_Register:inst|a_saved_reg[9]~4    ; LCCOMB_X51_Y35_N4  ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Input_State_Register:inst|b_saved_reg[9]~4    ; LCCOMB_X51_Y36_N8  ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Input_State_Register:inst|mode_saved_reg[0]~4 ; LCCOMB_X51_Y36_N6  ; 2       ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Input_State_Register:inst|process_0~0         ; LCCOMB_X51_Y36_N24 ; 6       ; Clock enable ; no     ; --                   ; --               ; --                        ;
-; Operation_Controller:inst1|process_0~1        ; LCCOMB_X46_Y32_N22 ; 9       ; Sync. load   ; no     ; --                   ; --               ; --                        ;
-; Operation_Controller:inst1|rem_reg~24         ; LCCOMB_X44_Y32_N28 ; 10      ; Sync. clear  ; no     ; --                   ; --               ; --                        ;
-; Operation_Controller:inst1|result_reg~18      ; LCCOMB_X49_Y31_N22 ; 22      ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|Equal0~2            ; LCCOMB_X57_Y31_N0  ; 3       ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|Equal0~3            ; LCCOMB_X57_Y31_N4  ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|Equal0~4            ; LCCOMB_X57_Y31_N22 ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|a_saved_reg[0]~0    ; LCCOMB_X54_Y31_N24 ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|b_saved_reg[0]~0    ; LCCOMB_X54_Y31_N26 ; 10      ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|mode_saved_reg[1]~4 ; LCCOMB_X54_Y31_N30 ; 2       ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Input_State_Register:inst|process_0~0         ; LCCOMB_X54_Y31_N8  ; 6       ; Clock enable ; no     ; --                   ; --               ; --                        ;
+; Operation_Controller:inst1|process_0~2        ; LCCOMB_X43_Y26_N10 ; 9       ; Sync. load   ; no     ; --                   ; --               ; --                        ;
+; Operation_Controller:inst1|rem_reg~24         ; LCCOMB_X43_Y25_N30 ; 10      ; Sync. clear  ; no     ; --                   ; --               ; --                        ;
+; Operation_Controller:inst1|result_reg~10      ; LCCOMB_X55_Y33_N24 ; 22      ; Clock enable ; no     ; --                   ; --               ; --                        ;
 ; RESET                                         ; PIN_B8             ; 71      ; Async. clear ; no     ; --                   ; --               ; --                        ;
 +-----------------------------------------------+--------------------+---------+--------------+--------+----------------------+------------------+---------------------------+
 
@@ -1349,7 +1351,7 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +------+----------+---------+--------------------------------------+----------------------+------------------+---------------------------+
 ; Name ; Location ; Fan-Out ; Fan-Out Using Intentional Clock Skew ; Global Resource Used ; Global Line Name ; Enable Signal Source Name ;
 +------+----------+---------+--------------------------------------+----------------------+------------------+---------------------------+
-; CLK  ; PIN_P11  ; 71      ; 2                                    ; Global Clock         ; GCLK19           ; --                        ;
+; CLK  ; PIN_P11  ; 71      ; 1                                    ; Global Clock         ; GCLK19           ; --                        ;
 +------+----------+---------+--------------------------------------+----------------------+------------------+---------------------------+
 
 
@@ -1358,51 +1360,51 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +-----------------------+---------------------------+
 ; Routing Resource Type ; Usage                     ;
 +-----------------------+---------------------------+
-; Block interconnects   ; 4,797 / 148,641 ( 3 % )   ;
-; C16 interconnects     ; 47 / 5,382 ( < 1 % )      ;
-; C4 interconnects      ; 2,033 / 106,704 ( 2 % )   ;
-; Direct links          ; 1,234 / 148,641 ( < 1 % ) ;
+; Block interconnects   ; 4,791 / 148,641 ( 3 % )   ;
+; C16 interconnects     ; 66 / 5,382 ( 1 % )        ;
+; C4 interconnects      ; 2,140 / 106,704 ( 2 % )   ;
+; Direct links          ; 1,130 / 148,641 ( < 1 % ) ;
 ; Global clocks         ; 1 / 20 ( 5 % )            ;
-; Local interconnects   ; 1,530 / 49,760 ( 3 % )    ;
+; Local interconnects   ; 1,557 / 49,760 ( 3 % )    ;
 ; NSLEEPs               ; 0 / 500 ( 0 % )           ;
-; R24 interconnects     ; 48 / 5,406 ( < 1 % )      ;
-; R4 interconnects      ; 2,246 / 147,764 ( 2 % )   ;
+; R24 interconnects     ; 65 / 5,406 ( 1 % )        ;
+; R4 interconnects      ; 2,394 / 147,764 ( 2 % )   ;
 +-----------------------+---------------------------+
 
 
 +-----------------------------------------------------------------------------+
 ; LAB Logic Elements                                                          ;
 +---------------------------------------------+-------------------------------+
-; Number of Logic Elements  (Average = 13.83) ; Number of LABs  (Total = 293) ;
+; Number of Logic Elements  (Average = 13.71) ; Number of LABs  (Total = 296) ;
 +---------------------------------------------+-------------------------------+
-; 1                                           ; 13                            ;
+; 1                                           ; 15                            ;
 ; 2                                           ; 7                             ;
-; 3                                           ; 3                             ;
-; 4                                           ; 3                             ;
-; 5                                           ; 1                             ;
-; 6                                           ; 3                             ;
-; 7                                           ; 4                             ;
-; 8                                           ; 2                             ;
-; 9                                           ; 5                             ;
+; 3                                           ; 6                             ;
+; 4                                           ; 2                             ;
+; 5                                           ; 3                             ;
+; 6                                           ; 1                             ;
+; 7                                           ; 2                             ;
+; 8                                           ; 1                             ;
+; 9                                           ; 4                             ;
 ; 10                                          ; 3                             ;
 ; 11                                          ; 4                             ;
-; 12                                          ; 4                             ;
-; 13                                          ; 8                             ;
-; 14                                          ; 18                            ;
-; 15                                          ; 25                            ;
-; 16                                          ; 190                           ;
+; 12                                          ; 6                             ;
+; 13                                          ; 10                            ;
+; 14                                          ; 17                            ;
+; 15                                          ; 29                            ;
+; 16                                          ; 186                           ;
 +---------------------------------------------+-------------------------------+
 
 
 +--------------------------------------------------------------------+
 ; LAB-wide Signals                                                   ;
 +------------------------------------+-------------------------------+
-; LAB-wide Signals  (Average = 0.18) ; Number of LABs  (Total = 293) ;
+; LAB-wide Signals  (Average = 0.18) ; Number of LABs  (Total = 296) ;
 +------------------------------------+-------------------------------+
 ; 1 Async. clear                     ; 18                            ;
 ; 1 Clock                            ; 18                            ;
 ; 1 Clock enable                     ; 12                            ;
-; 1 Sync. clear                      ; 1                             ;
+; 1 Sync. clear                      ; 2                             ;
 ; 1 Sync. load                       ; 1                             ;
 ; 2 Clock enables                    ; 3                             ;
 +------------------------------------+-------------------------------+
@@ -1411,113 +1413,118 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +------------------------------------------------------------------------------+
 ; LAB Signals Sourced                                                          ;
 +----------------------------------------------+-------------------------------+
-; Number of Signals Sourced  (Average = 13.49) ; Number of LABs  (Total = 293) ;
+; Number of Signals Sourced  (Average = 13.38) ; Number of LABs  (Total = 296) ;
 +----------------------------------------------+-------------------------------+
 ; 0                                            ; 0                             ;
-; 1                                            ; 13                            ;
-; 2                                            ; 7                             ;
-; 3                                            ; 3                             ;
-; 4                                            ; 3                             ;
+; 1                                            ; 14                            ;
+; 2                                            ; 8                             ;
+; 3                                            ; 6                             ;
+; 4                                            ; 2                             ;
 ; 5                                            ; 3                             ;
-; 6                                            ; 4                             ;
-; 7                                            ; 13                            ;
-; 8                                            ; 3                             ;
-; 9                                            ; 7                             ;
+; 6                                            ; 3                             ;
+; 7                                            ; 10                            ;
+; 8                                            ; 4                             ;
+; 9                                            ; 5                             ;
 ; 10                                           ; 2                             ;
-; 11                                           ; 5                             ;
-; 12                                           ; 4                             ;
-; 13                                           ; 10                            ;
-; 14                                           ; 17                            ;
+; 11                                           ; 6                             ;
+; 12                                           ; 8                             ;
+; 13                                           ; 11                            ;
+; 14                                           ; 22                            ;
 ; 15                                           ; 44                            ;
-; 16                                           ; 140                           ;
-; 17                                           ; 3                             ;
-; 18                                           ; 4                             ;
-; 19                                           ; 1                             ;
+; 16                                           ; 132                           ;
+; 17                                           ; 5                             ;
+; 18                                           ; 3                             ;
+; 19                                           ; 2                             ;
 ; 20                                           ; 2                             ;
-; 21                                           ; 2                             ;
+; 21                                           ; 0                             ;
 ; 22                                           ; 1                             ;
 ; 23                                           ; 0                             ;
 ; 24                                           ; 0                             ;
 ; 25                                           ; 1                             ;
-; 26                                           ; 1                             ;
+; 26                                           ; 0                             ;
+; 27                                           ; 1                             ;
+; 28                                           ; 1                             ;
 +----------------------------------------------+-------------------------------+
 
 
 +---------------------------------------------------------------------------------+
 ; LAB Signals Sourced Out                                                         ;
 +-------------------------------------------------+-------------------------------+
-; Number of Signals Sourced Out  (Average = 9.63) ; Number of LABs  (Total = 293) ;
+; Number of Signals Sourced Out  (Average = 9.47) ; Number of LABs  (Total = 296) ;
 +-------------------------------------------------+-------------------------------+
 ; 0                                               ; 0                             ;
-; 1                                               ; 21                            ;
-; 2                                               ; 15                            ;
-; 3                                               ; 3                             ;
-; 4                                               ; 4                             ;
-; 5                                               ; 10                            ;
-; 6                                               ; 15                            ;
-; 7                                               ; 21                            ;
-; 8                                               ; 23                            ;
-; 9                                               ; 17                            ;
-; 10                                              ; 21                            ;
-; 11                                              ; 20                            ;
-; 12                                              ; 43                            ;
+; 1                                               ; 22                            ;
+; 2                                               ; 13                            ;
+; 3                                               ; 9                             ;
+; 4                                               ; 7                             ;
+; 5                                               ; 8                             ;
+; 6                                               ; 9                             ;
+; 7                                               ; 29                            ;
+; 8                                               ; 18                            ;
+; 9                                               ; 18                            ;
+; 10                                              ; 18                            ;
+; 11                                              ; 30                            ;
+; 12                                              ; 40                            ;
 ; 13                                              ; 26                            ;
-; 14                                              ; 14                            ;
-; 15                                              ; 15                            ;
-; 16                                              ; 22                            ;
-; 17                                              ; 1                             ;
+; 14                                              ; 19                            ;
+; 15                                              ; 9                             ;
+; 16                                              ; 18                            ;
+; 17                                              ; 0                             ;
 ; 18                                              ; 0                             ;
 ; 19                                              ; 0                             ;
 ; 20                                              ; 0                             ;
 ; 21                                              ; 0                             ;
 ; 22                                              ; 0                             ;
-; 23                                              ; 1                             ;
+; 23                                              ; 0                             ;
 ; 24                                              ; 0                             ;
-; 25                                              ; 0                             ;
-; 26                                              ; 1                             ;
+; 25                                              ; 1                             ;
+; 26                                              ; 0                             ;
+; 27                                              ; 1                             ;
+; 28                                              ; 1                             ;
 +-------------------------------------------------+-------------------------------+
 
 
 +------------------------------------------------------------------------------+
 ; LAB Distinct Inputs                                                          ;
 +----------------------------------------------+-------------------------------+
-; Number of Distinct Inputs  (Average = 15.19) ; Number of LABs  (Total = 293) ;
+; Number of Distinct Inputs  (Average = 14.99) ; Number of LABs  (Total = 296) ;
 +----------------------------------------------+-------------------------------+
 ; 0                                            ; 0                             ;
 ; 1                                            ; 0                             ;
-; 2                                            ; 12                            ;
-; 3                                            ; 4                             ;
-; 4                                            ; 8                             ;
-; 5                                            ; 3                             ;
-; 6                                            ; 5                             ;
-; 7                                            ; 5                             ;
-; 8                                            ; 14                            ;
-; 9                                            ; 8                             ;
-; 10                                           ; 15                            ;
-; 11                                           ; 16                            ;
-; 12                                           ; 17                            ;
-; 13                                           ; 23                            ;
-; 14                                           ; 14                            ;
-; 15                                           ; 25                            ;
-; 16                                           ; 15                            ;
-; 17                                           ; 12                            ;
-; 18                                           ; 10                            ;
-; 19                                           ; 6                             ;
-; 20                                           ; 11                            ;
+; 2                                            ; 7                             ;
+; 3                                            ; 6                             ;
+; 4                                            ; 11                            ;
+; 5                                            ; 6                             ;
+; 6                                            ; 4                             ;
+; 7                                            ; 9                             ;
+; 8                                            ; 11                            ;
+; 9                                            ; 11                            ;
+; 10                                           ; 12                            ;
+; 11                                           ; 18                            ;
+; 12                                           ; 15                            ;
+; 13                                           ; 21                            ;
+; 14                                           ; 20                            ;
+; 15                                           ; 21                            ;
+; 16                                           ; 8                             ;
+; 17                                           ; 17                            ;
+; 18                                           ; 8                             ;
+; 19                                           ; 13                            ;
+; 20                                           ; 14                            ;
 ; 21                                           ; 8                             ;
-; 22                                           ; 11                            ;
-; 23                                           ; 3                             ;
-; 24                                           ; 3                             ;
-; 25                                           ; 16                            ;
+; 22                                           ; 8                             ;
+; 23                                           ; 4                             ;
+; 24                                           ; 5                             ;
+; 25                                           ; 10                            ;
 ; 26                                           ; 6                             ;
-; 27                                           ; 2                             ;
-; 28                                           ; 2                             ;
-; 29                                           ; 9                             ;
-; 30                                           ; 4                             ;
-; 31                                           ; 1                             ;
-; 32                                           ; 1                             ;
+; 27                                           ; 4                             ;
+; 28                                           ; 6                             ;
+; 29                                           ; 6                             ;
+; 30                                           ; 2                             ;
+; 31                                           ; 2                             ;
+; 32                                           ; 0                             ;
 ; 33                                           ; 1                             ;
-; 34                                           ; 2                             ;
+; 34                                           ; 0                             ;
+; 35                                           ; 1                             ;
 +----------------------------------------------+-------------------------------+
 
 
@@ -1632,8 +1639,6 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; HEX5[0]            ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; CLK                ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; RESET              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
-; SW[1]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
-; SW[0]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; START              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; SW[9]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; SW[8]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
@@ -1643,6 +1648,8 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; SW[4]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; SW[3]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 ; SW[2]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SW[1]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SW[0]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
 +--------------------+-----------+--------------+-----------+--------------+--------------+-----------+-----------+--------------+-----------+-----------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+-----------+--------------+--------------+
 
 
@@ -1740,7 +1747,7 @@ Info (170137): Fitter placement was successful
 Info (170192): Fitter placement operations ending: elapsed time is 00:00:04
 Info (170193): Fitter routing operations beginning
 Info (170195): Router estimated average interconnect usage is 1% of the available device resources
-    Info (170196): Router estimated peak interconnect usage is 12% of the available device resources in the region that extends from location X45_Y22 to location X55_Y32
+    Info (170196): Router estimated peak interconnect usage is 16% of the available device resources in the region that extends from location X45_Y22 to location X55_Y32
 Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
     Info (170201): Optimizations that may affect the design's routability were skipped
 Info (170194): Fitter routing operations ending: elapsed time is 00:00:01
@@ -1753,8 +1760,6 @@ Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
 Warning (169177): 13 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing MAX 10 Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
     Info (169178): Pin CLK uses I/O standard 3.3-V LVTTL at P11
     Info (169178): Pin RESET uses I/O standard 3.3-V LVTTL at B8
-    Info (169178): Pin SW[1] uses I/O standard 3.3-V LVTTL at C11
-    Info (169178): Pin SW[0] uses I/O standard 3.3-V LVTTL at C10
     Info (169178): Pin START uses I/O standard 3.3-V LVTTL at A7
     Info (169178): Pin SW[9] uses I/O standard 3.3-V LVTTL at F15
     Info (169178): Pin SW[8] uses I/O standard 3.3-V LVTTL at B14
@@ -1764,10 +1769,12 @@ Warning (169177): 13 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 
     Info (169178): Pin SW[4] uses I/O standard 3.3-V LVTTL at A12
     Info (169178): Pin SW[3] uses I/O standard 3.3-V LVTTL at C12
     Info (169178): Pin SW[2] uses I/O standard 3.3-V LVTTL at D12
+    Info (169178): Pin SW[1] uses I/O standard 3.3-V LVTTL at C11
+    Info (169178): Pin SW[0] uses I/O standard 3.3-V LVTTL at C10
 Info (144001): Generated suppressed messages file C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/output_files/DigitalMiniProject.fit.smsg
 Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
-    Info: Peak virtual memory: 6470 megabytes
-    Info: Processing ended: Wed Oct 21 14:35:17 2026
+    Info: Peak virtual memory: 6473 megabytes
+    Info: Processing ended: Wed Oct 21 15:12:55 2026
     Info: Elapsed time: 00:00:12
     Info: Total CPU time (on all processors): 00:00:40
 

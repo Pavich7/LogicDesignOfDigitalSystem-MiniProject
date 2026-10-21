@@ -29,27 +29,27 @@ architecture RTL of Display_Controller is
     subtype seg8 is STD_LOGIC_VECTOR(7 downto 0);
 
     constant BLANK : seg8 := "11111111";
-    constant MINUS : seg8 := "11111110";
+    constant MINUS : seg8 := "01111111";
     constant SEP   : seg8 := "01101101";
 
     function digit(d : integer) return seg8 is
     begin
         case d is
-            when 0 => return "00000011"; --abcdefg dp
-            when 1 => return "10011111";
-            when 2 => return "00100101";
-            when 3 => return "00001101";
-            when 4 => return "10011001";
-            when 5 => return "01001001";
-            when 6 => return "01000001";
-            when 7 => return "00011111";
+            when 0 => return "10000001"; --abcdefg dp
+            when 1 => return "11110011";
+            when 2 => return "01001001";
+            when 3 => return "01100001";
+            when 4 => return "00110011";
+            when 5 => return "00100101";
+            when 6 => return "00000101";
+            when 7 => return "11110001";
             when 8 => return "00000001";
-            when 9 => return "00001001";
-            when others => return "01110001"; -- F
+            when 9 => return "00100001";
+            when others => return "00011101"; -- F
         end case;
     end function;
 
-    constant F_SEG : seg8 := "01110001";
+    constant F_SEG : seg8 := "00011101";
 
 begin
     process(STATE, A_TEMP, B_TEMP, MODE_TEMP,
@@ -75,11 +75,11 @@ begin
 
             -- S0: Input A message
             when "000" =>
-                HEX5 <= "11110011";
-                HEX4 <= "11010101";
-                HEX3 <= "00110001";
+                HEX5 <= "10011111";
+                HEX4 <= "01010111";
+                HEX3 <= "00011001";
                 HEX2 <= "11000111";
-                HEX1 <= "11100000"; -- decimal point on
+                HEX1 <= "00001110"; -- decimal point on
                 HEX0 <= "00010001";
 
             -- S1: Display temporary A
@@ -98,42 +98,42 @@ begin
                 ones := magnitude mod 10;
 
                 if magnitude >= 100 then
-                    HEX4 <= digit(hundreds);
-                    HEX3 <= digit(tens);
-                    HEX2 <= digit(ones);
+                    HEX2 <= digit(hundreds);
+                    HEX1 <= digit(tens);
+                    HEX0 <= digit(ones);
                 elsif magnitude >= 10 then
-                    HEX3 <= digit(tens);
-                    HEX2 <= digit(ones);
+                    HEX1 <= digit(tens);
+                    HEX0 <= digit(ones);
                 else
-                    HEX2 <= digit(ones);
+                    HEX0 <= digit(ones);
                 end if;
 
             -- S2: Function message
             when "010" =>
-                HEX5 <= "01110001";
+                HEX5 <= "00011101";
                 HEX4 <= "11000111";
-                HEX3 <= "11010101";
-                HEX2 <= "01100010"; -- decimal point on
+                HEX3 <= "01010111";
+                HEX2 <= "10001100"; -- decimal point on
 
             -- S3: Function selection
             when "011" =>
                 case MODE_TEMP is
                     when "00" => -- Division
-                        HEX5 <= "11111101";
-                        HEX4 <= "10010011";
-                        HEX3 <= "11111101";
+                        HEX5 <= "01111111";
+                        HEX4 <= "01101101";
+                        HEX3 <= "01111111";
 
                     when "01" => -- Multiplication
-                        HEX5 <= "11110001";
-                        HEX4 <= "11110011";
+                        HEX5 <= "00011111";
+                        HEX4 <= "10011111";
 
                     when "10" => -- Subtraction
-                        HEX5 <= "11111101";
-                        HEX4 <= "11111101";
+                        HEX5 <= "01111111";
+                        HEX4 <= "01111111";
 
                     when "11" => -- Addition
-                        HEX5 <= "10011101";
-                        HEX4 <= "11111101";
+                        HEX5 <= "01110011";
+                        HEX4 <= "01111111";
 
                     when others =>
                         null;
@@ -141,11 +141,11 @@ begin
 
             -- S4: Input B message
             when "100" =>
-                HEX5 <= "11110011";
-                HEX4 <= "11010101";
-                HEX3 <= "00110001";
+                HEX5 <= "10011111";
+                HEX4 <= "01010111";
+                HEX3 <= "00011001";
                 HEX2 <= "11000111";
-                HEX1 <= "11100000";
+                HEX1 <= "00001110"; -- decimal point on
                 HEX0 <= "00000001";
 
             -- S5: Display temporary B
@@ -164,14 +164,14 @@ begin
                 ones := magnitude mod 10;
 
                 if magnitude >= 100 then
-                    HEX4 <= digit(hundreds);
-                    HEX3 <= digit(tens);
-                    HEX2 <= digit(ones);
+                    HEX2 <= digit(hundreds);
+                    HEX1 <= digit(tens);
+                    HEX0 <= digit(ones);
                 elsif magnitude >= 10 then
-                    HEX3 <= digit(tens);
-                    HEX2 <= digit(ones);
+                    HEX1 <= digit(tens);
+                    HEX0 <= digit(ones);
                 else
-                    HEX2 <= digit(ones);
+                    HEX0 <= digit(ones);
                 end if;
 
             -- S6: Display calculation
@@ -227,14 +227,14 @@ begin
                         ones := magnitude mod 10;
 
                         if magnitude >= 100 then
-                            HEX4 <= digit(hundreds);
-                            HEX3 <= digit(tens);
-                            HEX2 <= digit(ones);
+                            HEX2 <= digit(hundreds);
+                            HEX1 <= digit(tens);
+                            HEX0 <= digit(ones);
                         elsif magnitude >= 10 then
-                            HEX3 <= digit(tens);
-                            HEX2 <= digit(ones);
+                            HEX1 <= digit(tens);
+                            HEX0 <= digit(ones);
                         else
-                            HEX2 <= digit(ones);
+                            HEX0 <= digit(ones);
                         end if;
                     end if;
                 end if;

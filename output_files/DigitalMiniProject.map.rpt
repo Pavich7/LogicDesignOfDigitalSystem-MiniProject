@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DigitalMiniProject
-Wed Oct 21 14:35:04 2026
+Wed Oct 21 15:12:42 2026
 Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 
 
@@ -29,21 +29,21 @@ Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
  21. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_R
  22. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT
  23. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod5
- 24. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div5
+ 24. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod7
  25. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod1
  26. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod3
- 27. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod7
- 28. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div7
- 29. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod6
- 30. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod4
- 31. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div1
- 32. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod0
- 33. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div3
- 34. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod2
- 35. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div4
+ 27. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div7
+ 28. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod6
+ 29. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div5
+ 30. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div1
+ 31. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod0
+ 32. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div3
+ 33. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod2
+ 34. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div0
+ 35. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div2
  36. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div6
- 37. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div2
- 38. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div0
+ 37. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod4
+ 38. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div4
  39. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT"
  40. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_R"
  41. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q"
@@ -78,13 +78,13 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +------------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Wed Oct 21 14:35:04 2026       ;
+; Analysis & Synthesis Status        ; Successful - Wed Oct 21 15:12:42 2026       ;
 ; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
 ; Revision Name                      ; DigitalMiniProject                          ;
 ; Top-level Entity Name              ; DigitalMiniProject                          ;
 ; Family                             ; MAX 10                                      ;
-; Total logic elements               ; 4,085                                       ;
-;     Total combinational functions  ; 4,040                                       ;
+; Total logic elements               ; 4,092                                       ;
+;     Total combinational functions  ; 4,047                                       ;
 ;     Dedicated logic registers      ; 71                                          ;
 ; Total registers                    ; 71                                          ;
 ; Total pins                         ; 62                                          ;
@@ -230,9 +230,6 @@ https://fpgasoftware.intel.com/eula.
 ; db/alt_u_div_gke.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_gke.tdf          ;         ;
 ; db/add_sub_t3c.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_t3c.tdf            ;         ;
 ; db/add_sub_u3c.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_u3c.tdf            ;         ;
-; db/lpm_divide_jtl.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_jtl.tdf         ;         ;
-; db/sign_div_unsign_llh.tdf       ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_llh.tdf    ;         ;
-; db/alt_u_div_khe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_khe.tdf          ;         ;
 ; db/lpm_divide_u4o.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_u4o.tdf         ;         ;
 ; db/abs_divider_0dg.tdf           ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_0dg.tdf        ;         ;
 ; db/alt_u_div_kke.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_kke.tdf          ;         ;
@@ -241,6 +238,9 @@ https://fpgasoftware.intel.com/eula.
 ; db/abs_divider_ibg.tdf           ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_ibg.tdf        ;         ;
 ; db/alt_u_div_ohe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_ohe.tdf          ;         ;
 ; db/lpm_abs_o99.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_o99.tdf            ;         ;
+; db/lpm_divide_jtl.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_jtl.tdf         ;         ;
+; db/sign_div_unsign_llh.tdf       ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_llh.tdf    ;         ;
+; db/alt_u_div_khe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_khe.tdf          ;         ;
 ; db/lpm_divide_gbo.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_gbo.tdf         ;         ;
 ; db/abs_divider_lbg.tdf           ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_lbg.tdf        ;         ;
 ; db/alt_u_div_uhe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_uhe.tdf          ;         ;
@@ -253,16 +253,16 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+-----------+
 ; Resource                                    ; Usage     ;
 +---------------------------------------------+-----------+
-; Estimated Total logic elements              ; 4,085     ;
+; Estimated Total logic elements              ; 4,092     ;
 ;                                             ;           ;
-; Total combinational functions               ; 4040      ;
+; Total combinational functions               ; 4047      ;
 ; Logic element usage by number of LUT inputs ;           ;
-;     -- 4 input functions                    ; 1308      ;
-;     -- 3 input functions                    ; 1346      ;
-;     -- <=2 input functions                  ; 1386      ;
+;     -- 4 input functions                    ; 1315      ;
+;     -- 3 input functions                    ; 1372      ;
+;     -- <=2 input functions                  ; 1360      ;
 ;                                             ;           ;
 ; Logic elements by mode                      ;           ;
-;     -- normal mode                          ; 2737      ;
+;     -- normal mode                          ; 2744      ;
 ;     -- arithmetic mode                      ; 1303      ;
 ;                                             ;           ;
 ; Total registers                             ; 71        ;
@@ -275,7 +275,7 @@ https://fpgasoftware.intel.com/eula.
 ;                                             ;           ;
 ; Maximum fan-out node                        ; CLK~input ;
 ; Maximum fan-out                             ; 71        ;
-; Total fan-out                               ; 12140     ;
+; Total fan-out                               ; 12193     ;
 ; Average fan-out                             ; 2.87      ;
 +---------------------------------------------+-----------+
 
@@ -285,8 +285,8 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
 ; Compilation Hierarchy Node                  ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                                                                                                          ; Entity Name               ; Library Name ;
 +---------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
-; |DigitalMiniProject                         ; 4040 (0)            ; 71 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 62   ; 0            ; 0          ; |DigitalMiniProject                                                                                                                          ; DigitalMiniProject        ; work         ;
-;    |Display_Controller:inst2|               ; 3331 (658)          ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2                                                                                                 ; Display_Controller        ; work         ;
+; |DigitalMiniProject                         ; 4047 (0)            ; 71 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 62   ; 0            ; 0          ; |DigitalMiniProject                                                                                                                          ; DigitalMiniProject        ; work         ;
+;    |Display_Controller:inst2|               ; 3341 (659)          ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2                                                                                                 ; Display_Controller        ; work         ;
 ;       |lpm_divide:Div0|                     ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_gbo:auto_generated|    ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
 ;             |abs_divider_lbg:divider|       ; 115 (12)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
@@ -319,26 +319,26 @@ https://fpgasoftware.intel.com/eula.
 ;          |lpm_divide_dbo:auto_generated|    ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
 ;             |abs_divider_ibg:divider|       ; 140 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider                           ; abs_divider_ibg           ; work         ;
 ;                |alt_u_div_ohe:divider|      ; 116 (116)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider|alt_u_div_ohe:divider     ; alt_u_div_ohe             ; work         ;
-;       |lpm_divide:Mod0|                     ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 239 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;       |lpm_divide:Mod0|                     ; 242 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 242 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 242 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 204 (204)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 11 (11)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
 ;       |lpm_divide:Mod1|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
 ;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 203 (203)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
 ;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;       |lpm_divide:Mod2|                     ; 242 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 242 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 242 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;       |lpm_divide:Mod2|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 204 (204)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;       |lpm_divide:Mod3|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 13 (13)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod3|                     ; 244 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 244 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 244 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 203 (203)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 17 (17)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
 ;       |lpm_divide:Mod4|                     ; 151 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4                                                                                 ; lpm_divide                ; work         ;
 ;          |lpm_divide_4nl:auto_generated|    ; 151 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated                                                   ; lpm_divide_4nl            ; work         ;
 ;             |sign_div_unsign_3nh:divider|   ; 151 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider                       ; sign_div_unsign_3nh       ; work         ;
@@ -347,18 +347,18 @@ https://fpgasoftware.intel.com/eula.
 ;          |lpm_divide_4nl:auto_generated|    ; 150 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated                                                   ; lpm_divide_4nl            ; work         ;
 ;             |sign_div_unsign_3nh:divider|   ; 150 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider                       ; sign_div_unsign_3nh       ; work         ;
 ;                |alt_u_div_gke:divider|      ; 150 (150)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider|alt_u_div_gke:divider ; alt_u_div_gke             ; work         ;
-;       |lpm_divide:Mod6|                     ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 239 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;       |lpm_divide:Mod6|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 204 (204)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 11 (11)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;       |lpm_divide:Mod7|                     ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7                                                                                 ; lpm_divide                ; work         ;
-;          |lpm_divide_u4o:auto_generated|    ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
-;             |abs_divider_0dg:divider|       ; 239 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 13 (13)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod7|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
 ;                |alt_u_div_kke:divider|      ; 203 (203)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
-;                |lpm_abs_6b9:my_abs_num|     ; 12 (12)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
-;    |Input_State_Register:inst|              ; 12 (12)             ; 48 (48)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Input_State_Register:inst                                                                                                ; Input_State_Register      ; work         ;
-;    |Operation_Controller:inst1|             ; 697 (115)           ; 23 (23)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1                                                                                               ; Operation_Controller      ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;    |Input_State_Register:inst|              ; 11 (11)             ; 48 (48)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Input_State_Register:inst                                                                                                ; Input_State_Register      ; work         ;
+;    |Operation_Controller:inst1|             ; 695 (107)           ; 23 (23)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1                                                                                               ; Operation_Controller      ; work         ;
 ;       |Adder_Subtractor:U_ADD_SUB|          ; 18 (1)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB                                                                    ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:0:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:0:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:1:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:1:FA                                   ; Full_Adder                ; work         ;
@@ -369,17 +369,19 @@ https://fpgasoftware.intel.com/eula.
 ;          |Full_Adder:\gen_full_adders:6:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:6:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:7:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:7:FA                                   ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:8:FA                                   ; Full_Adder                ; work         ;
-;       |Adder_Subtractor:U_NEG_PRODUCT|      ; 4 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT                                                                ; Adder_Subtractor          ; work         ;
+;       |Adder_Subtractor:U_NEG_PRODUCT|      ; 5 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT                                                                ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:3:FA                               ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:4:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:4:FA                               ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:6:FA                               ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:8:FA                               ; Full_Adder                ; work         ;
-;       |Adder_Subtractor:U_NEG_Q|            ; 9 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q                                                                      ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:9:FA                               ; Full_Adder                ; work         ;
+;       |Adder_Subtractor:U_NEG_Q|            ; 11 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q                                                                      ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:3:FA                                     ; Full_Adder                ; work         ;
-;          |Full_Adder:\gen_full_adders:4:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:4:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:4:FA| ; 3 (3)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:4:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:5:FA| ; 3 (3)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:5:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:6:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:8:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:9:FA                                     ; Full_Adder                ; work         ;
 ;       |Adder_Subtractor:U_NEG_R|            ; 9 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R                                                                      ; Adder_Subtractor          ; work         ;
 ;          |Full_Adder:\gen_full_adders:1:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:1:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:2:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:2:FA                                     ; Full_Adder                ; work         ;
@@ -390,8 +392,8 @@ https://fpgasoftware.intel.com/eula.
 ;          |Full_Adder:\gen_full_adders:7:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:7:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:8:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:8:FA                                     ; Full_Adder                ; work         ;
 ;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:9:FA                                     ; Full_Adder                ; work         ;
-;       |Binary_Division_Top:U_DIV|           ; 344 (4)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV                                                                     ; Binary_Division_Top       ; work         ;
-;          |Binary_Division:U_Div|            ; 302 (302)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div                                               ; Binary_Division           ; work         ;
+;       |Binary_Division_Top:U_DIV|           ; 347 (4)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV                                                                     ; Binary_Division_Top       ; work         ;
+;          |Binary_Division:U_Div|            ; 305 (305)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div                                               ; Binary_Division           ; work         ;
 ;          |Magnitude_and_Sign:U_A|           ; 19 (19)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_A                                              ; Magnitude_and_Sign        ; work         ;
 ;          |Magnitude_and_Sign:U_B|           ; 19 (19)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_B                                              ; Magnitude_and_Sign        ; work         ;
 ;       |Multiplication_Calculator:U_MULT|    ; 198 (198)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Multiplication_Calculator:U_MULT                                                              ; Multiplication_Calculator ; work         ;
@@ -419,7 +421,7 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------+---------+
 ; Inverted Register                      ; Fan out ;
 +----------------------------------------+---------+
-; Operation_Controller:inst1|done_reg    ; 16      ;
+; Operation_Controller:inst1|done_reg    ; 15      ;
 ; Input_State_Register:inst|start_prev   ; 1       ;
 ; Total number of inverted registers = 2 ;         ;
 +----------------------------------------+---------+
@@ -430,16 +432,16 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                          ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------+
-; 7:1                ; 9 bits    ; 36 LEs        ; 18 LEs               ; 18 LEs                 ; Yes        ; |DigitalMiniProject|Operation_Controller:inst1|rem_reg[2]                                           ;
-; 11:1               ; 9 bits    ; 63 LEs        ; 36 LEs               ; 27 LEs                 ; Yes        ; |DigitalMiniProject|Operation_Controller:inst1|result_reg[2]                                        ;
-; 3:1                ; 9 bits    ; 18 LEs        ; 18 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div|R[5] ;
-; 6:1                ; 3 bits    ; 12 LEs        ; 12 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux32                                                  ;
-; 11:1               ; 4 bits    ; 28 LEs        ; 20 LEs               ; 8 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux30                                                  ;
-; 11:1               ; 3 bits    ; 21 LEs        ; 18 LEs               ; 3 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux29                                                  ;
-; 12:1               ; 11 bits   ; 88 LEs        ; 66 LEs               ; 22 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux40                                                  ;
-; 15:1               ; 6 bits    ; 60 LEs        ; 48 LEs               ; 12 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux19                                                  ;
-; 15:1               ; 2 bits    ; 20 LEs        ; 16 LEs               ; 4 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux10                                                  ;
-; 13:1               ; 4 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux12                                                  ;
+; 7:1                ; 9 bits    ; 36 LEs        ; 18 LEs               ; 18 LEs                 ; Yes        ; |DigitalMiniProject|Operation_Controller:inst1|rem_reg[6]                                           ;
+; 11:1               ; 9 bits    ; 63 LEs        ; 36 LEs               ; 27 LEs                 ; Yes        ; |DigitalMiniProject|Operation_Controller:inst1|result_reg[9]                                        ;
+; 3:1                ; 9 bits    ; 18 LEs        ; 18 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div|R[7] ;
+; 6:1                ; 2 bits    ; 8 LEs         ; 2 LEs                ; 6 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux20                                                  ;
+; 8:1                ; 3 bits    ; 15 LEs        ; 15 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux13                                                  ;
+; 12:1               ; 6 bits    ; 48 LEs        ; 30 LEs               ; 18 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux19                                                  ;
+; 12:1               ; 7 bits    ; 56 LEs        ; 42 LEs               ; 14 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux42                                                  ;
+; 14:1               ; 4 bits    ; 36 LEs        ; 32 LEs               ; 4 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux29                                                  ;
+; 14:1               ; 3 bits    ; 27 LEs        ; 21 LEs               ; 6 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux27                                                  ;
+; 15:1               ; 7 bits    ; 70 LEs        ; 56 LEs               ; 14 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux35                                                  ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------+
 
 
@@ -587,18 +589,18 @@ Note: In order to hide this table in the UI and the text report file, please set
 
 
 +-------------------------------------------------------------------------------------------+
-; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div5 ;
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod7 ;
 +------------------------+----------------+-------------------------------------------------+
 ; Parameter Name         ; Value          ; Type                                            ;
 +------------------------+----------------+-------------------------------------------------+
-; LPM_WIDTHN             ; 11             ; Untyped                                         ;
-; LPM_WIDTHD             ; 4              ; Untyped                                         ;
-; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
-; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
 ; LPM_PIPELINE           ; 0              ; Untyped                                         ;
-; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
 ; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
-; CBXI_PARAMETER         ; lpm_divide_jtl ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
 ; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
 ; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
 ; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
@@ -634,29 +636,6 @@ Note: In order to hide this table in the UI and the text report file, please set
 
 +-------------------------------------------------------------------------------------------+
 ; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod3 ;
-+------------------------+----------------+-------------------------------------------------+
-; Parameter Name         ; Value          ; Type                                            ;
-+------------------------+----------------+-------------------------------------------------+
-; LPM_WIDTHN             ; 12             ; Untyped                                         ;
-; LPM_WIDTHD             ; 12             ; Untyped                                         ;
-; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
-; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
-; LPM_PIPELINE           ; 0              ; Untyped                                         ;
-; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
-; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
-; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
-; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
-; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
-; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
-; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
-; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
-; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
-+------------------------+----------------+-------------------------------------------------+
-Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
-
-
-+-------------------------------------------------------------------------------------------+
-; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod7 ;
 +------------------------+----------------+-------------------------------------------------+
 ; Parameter Name         ; Value          ; Type                                            ;
 +------------------------+----------------+-------------------------------------------------+
@@ -725,18 +704,18 @@ Note: In order to hide this table in the UI and the text report file, please set
 
 
 +-------------------------------------------------------------------------------------------+
-; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod4 ;
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div5 ;
 +------------------------+----------------+-------------------------------------------------+
 ; Parameter Name         ; Value          ; Type                                            ;
 +------------------------+----------------+-------------------------------------------------+
 ; LPM_WIDTHN             ; 11             ; Untyped                                         ;
-; LPM_WIDTHD             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 4              ; Untyped                                         ;
 ; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
 ; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
 ; LPM_PIPELINE           ; 0              ; Untyped                                         ;
 ; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
 ; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
-; CBXI_PARAMETER         ; lpm_divide_4nl ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_jtl ; Untyped                                         ;
 ; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
 ; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
 ; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
@@ -840,30 +819,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 
 
 +-------------------------------------------------------------------------------------------+
-; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div4 ;
-+------------------------+----------------+-------------------------------------------------+
-; Parameter Name         ; Value          ; Type                                            ;
-+------------------------+----------------+-------------------------------------------------+
-; LPM_WIDTHN             ; 11             ; Untyped                                         ;
-; LPM_WIDTHD             ; 4              ; Untyped                                         ;
-; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
-; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
-; LPM_PIPELINE           ; 0              ; Untyped                                         ;
-; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
-; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
-; CBXI_PARAMETER         ; lpm_divide_jtl ; Untyped                                         ;
-; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
-; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
-; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
-; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
-; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
-; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
-+------------------------+----------------+-------------------------------------------------+
-Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
-
-
-+-------------------------------------------------------------------------------------------+
-; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div6 ;
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div0 ;
 +------------------------+----------------+-------------------------------------------------+
 ; Parameter Name         ; Value          ; Type                                            ;
 +------------------------+----------------+-------------------------------------------------+
@@ -909,7 +865,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 
 
 +-------------------------------------------------------------------------------------------+
-; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div0 ;
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div6 ;
 +------------------------+----------------+-------------------------------------------------+
 ; Parameter Name         ; Value          ; Type                                            ;
 +------------------------+----------------+-------------------------------------------------+
@@ -921,6 +877,52 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
 ; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
 ; CBXI_PARAMETER         ; lpm_divide_gbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod4 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 11             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_4nl ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div4 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 4              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_jtl ; Untyped                                         ;
 ; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
 ; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
 ; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
@@ -995,20 +997,20 @@ Note: In order to hide this table in the UI and the text report file, please set
 ;     CLR               ; 3                           ;
 ;     ENA CLR           ; 59                          ;
 ;     ENA CLR SCLR SLD  ; 9                           ;
-; cycloneiii_lcell_comb ; 4043                        ;
+; cycloneiii_lcell_comb ; 4049                        ;
 ;     arith             ; 1303                        ;
 ;         1 data inputs ; 28                          ;
 ;         2 data inputs ; 217                         ;
 ;         3 data inputs ; 1058                        ;
-;     normal            ; 2740                        ;
+;     normal            ; 2746                        ;
 ;         0 data inputs ; 139                         ;
-;         1 data inputs ; 15                          ;
-;         2 data inputs ; 990                         ;
-;         3 data inputs ; 288                         ;
-;         4 data inputs ; 1308                        ;
+;         1 data inputs ; 14                          ;
+;         2 data inputs ; 964                         ;
+;         3 data inputs ; 314                         ;
+;         4 data inputs ; 1315                        ;
 ;                       ;                             ;
 ; Max LUT depth         ; 67.90                       ;
-; Average LUT depth     ; 43.67                       ;
+; Average LUT depth     ; 43.76                       ;
 +-----------------------+-----------------------------+
 
 
@@ -1027,7 +1029,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
-    Info: Processing started: Wed Oct 21 14:34:55 2026
+    Info: Processing started: Wed Oct 21 15:12:33 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DigitalMiniProject -c DigitalMiniProject
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 14 of the 14 processors detected
@@ -1083,21 +1085,21 @@ Info (12128): Elaborating entity "Input_State_Register" for hierarchy "Input_Sta
 Info (12128): Elaborating entity "Display_Controller" for hierarchy "Display_Controller:inst2"
 Info (278001): Inferred 16 megafunctions from design logic
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 211
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 227
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod1" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 98
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod3" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 164
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 227
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 226
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 226
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod4" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 207
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div1" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 97
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod0" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 97
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div3" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 163
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod2" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 163
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div4" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 206
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div2" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 162
     Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div0" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 96
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div2" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 162
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod4" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 207
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div4" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 206
 Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Mod5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 211
 Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Mod5" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 211
     Info (12134): Parameter "LPM_WIDTHN" = "11"
@@ -1114,20 +1116,8 @@ Info (12021): Found 1 design units, including 1 entities, in source file db/add_
     Info (12023): Found entity 1: add_sub_t3c File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_t3c.tdf Line: 23
 Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_u3c.tdf
     Info (12023): Found entity 1: add_sub_u3c File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_u3c.tdf Line: 23
-Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
-Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div5" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
-    Info (12134): Parameter "LPM_WIDTHN" = "11"
-    Info (12134): Parameter "LPM_WIDTHD" = "4"
-    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
-    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
-Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_jtl.tdf
-    Info (12023): Found entity 1: lpm_divide_jtl File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_jtl.tdf Line: 25
-Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_llh.tdf
-    Info (12023): Found entity 1: sign_div_unsign_llh File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_llh.tdf Line: 25
-Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_khe.tdf
-    Info (12023): Found entity 1: alt_u_div_khe File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_khe.tdf Line: 27
-Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Mod1" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 98
-Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Mod1" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 98
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Mod7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 227
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Mod7" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 227
     Info (12134): Parameter "LPM_WIDTHN" = "12"
     Info (12134): Parameter "LPM_WIDTHD" = "12"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "SIGNED"
@@ -1156,8 +1146,20 @@ Info (12021): Found 1 design units, including 1 entities, in source file db/alt_
     Info (12023): Found entity 1: alt_u_div_ohe File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_ohe.tdf Line: 27
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_abs_o99.tdf
     Info (12023): Found entity 1: lpm_abs_o99 File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_o99.tdf Line: 25
-Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
-Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div6" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div5" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
+    Info (12134): Parameter "LPM_WIDTHN" = "11"
+    Info (12134): Parameter "LPM_WIDTHD" = "4"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_jtl.tdf
+    Info (12023): Found entity 1: lpm_divide_jtl File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_jtl.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_llh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_llh File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_llh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_khe.tdf
+    Info (12023): Found entity 1: alt_u_div_khe File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_khe.tdf Line: 27
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div0" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 96
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div0" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 96
     Info (12134): Parameter "LPM_WIDTHN" = "12"
     Info (12134): Parameter "LPM_WIDTHD" = "8"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "SIGNED"
@@ -1180,17 +1182,18 @@ Warning (13024): Output pins are stuck at VCC or GND
     Warning (13410): Pin "HEX3[0]" is stuck at VCC
     Warning (13410): Pin "HEX4[0]" is stuck at VCC
     Warning (13410): Pin "HEX5[4]" is stuck at VCC
+    Warning (13410): Pin "HEX5[0]" is stuck at VCC
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 4157 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 4165 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 13 input pins
     Info (21059): Implemented 49 output pins
-    Info (21061): Implemented 4095 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 14 warnings
-    Info: Peak virtual memory: 4893 megabytes
-    Info: Processing ended: Wed Oct 21 14:35:04 2026
+    Info (21061): Implemented 4103 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 15 warnings
+    Info: Peak virtual memory: 4921 megabytes
+    Info: Processing ended: Wed Oct 21 15:12:42 2026
     Info: Elapsed time: 00:00:09
-    Info: Total CPU time (on all processors): 00:00:17
+    Info: Total CPU time (on all processors): 00:00:16
 
 
