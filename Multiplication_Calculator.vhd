@@ -22,28 +22,26 @@ architecture Multiplication_Calculator_Logic of Multiplication_Calculator is
 	
 begin
 
-	PROCESS(X, Y, X_EXTEND)
-			variable TEMP : unsigned((N*2) downto 0);
-		begin
-		
-		TEMP := (others => '0'); --Initialize TEMP at 0
+	PROCESS(X, Y)
+		variable TEMP       : unsigned((2*N) downto 0);
+		variable X_EXTENDED : unsigned((2*N) downto 0);
+	begin
+		 TEMP := (others => '0');
 
-		X_EXTEND <= std_logic_vector(resize(unsigned(X), 2*N)); --Generic width extension
-		
-		for i in 0 to N-1 loop
-			if Y(i) = '1' then
-				TEMP := TEMP + shift_left(unsigned(X_EXTEND), i);
-			end if;
-		end loop;
-		
-		if TEMP(N*2) = '1' then --Detect Overflow
-			V <= '1';
-		else
-			V <= '0';
-		end if;
-		
-		Product <= STD_LOGIC_VECTOR(TEMP(N*2-1 downto 0));
-		
-	end PROCESS;
+		 -- Extend X to match TEMP's width
+		 X_EXTENDED := resize(unsigned(X), TEMP'length);
+
+		 for i in 0 to N-1 loop
+			  if Y(i) = '1' then
+					TEMP := TEMP + shift_left(X_EXTENDED, i);
+			  end if;
+		 end loop;
+
+		 -- Overflow flag
+		 V <= TEMP(2*N);
+
+		 -- Keep the lower 2*N bits as the product
+		 Product <= std_logic_vector(TEMP(2*N-1 downto 0));
+	END PROCESS;
 	
 end architecture Multiplication_Calculator_Logic;

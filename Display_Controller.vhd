@@ -10,7 +10,7 @@ entity Display_Controller is
         B_TEMP    : in  STD_LOGIC_VECTOR(9 downto 0);
         MODE_TEMP : in  STD_LOGIC_VECTOR(1 downto 0);
         RESULT    : in  STD_LOGIC_VECTOR(9 downto 0);
-        REM       : in  STD_LOGIC_VECTOR(9 downto 0);
+        REMAINDER       : in  STD_LOGIC_VECTOR(9 downto 0);
         V         : in  STD_LOGIC;
         N         : in  STD_LOGIC;
         DONE      : in  STD_LOGIC;
@@ -53,7 +53,7 @@ architecture RTL of Display_Controller is
 
 begin
     process(STATE, A_TEMP, B_TEMP, MODE_TEMP,
-            RESULT, REM, V, N, DONE)
+            RESULT, REMAINDER, V, N, DONE)
 
         variable value_int : integer;
         variable magnitude : integer;
@@ -188,7 +188,7 @@ begin
                     elsif MODE_TEMP = "00" then
                         -- Division: quotient and remainder
                         q := to_integer(signed(RESULT));
-                        r := to_integer(signed(REM));
+                        r := to_integer(signed(REMAINDER));
 
                         magnitude := abs(q);
                         if magnitude > 99 or abs(r) > 99 then

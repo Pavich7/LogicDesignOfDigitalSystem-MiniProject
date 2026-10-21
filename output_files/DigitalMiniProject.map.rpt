@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DigitalMiniProject
-Wed Oct 21 13:49:21 2026
+Wed Oct 21 14:06:47 2026
 Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 
 
@@ -44,7 +44,7 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +------------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Wed Oct 21 13:49:21 2026       ;
+; Analysis & Synthesis Status        ; Successful - Wed Oct 21 14:06:47 2026       ;
 ; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
 ; Revision Name                      ; DigitalMiniProject                          ;
 ; Top-level Entity Name              ; Multiplication_Calculator                   ;
@@ -277,7 +277,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
-    Info: Processing started: Wed Oct 21 13:49:15 2026
+    Info: Processing started: Wed Oct 21 14:06:41 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DigitalMiniProject -c DigitalMiniProject
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 14 of the 14 processors detected
@@ -304,6 +304,15 @@ Info (12021): Found 2 design units, including 1 entities, in source file binary_
 Info (12021): Found 2 design units, including 1 entities, in source file multiplication_calculator.vhd
     Info (12022): Found design unit 1: Multiplication_Calculator-Multiplication_Calculator_Logic File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Multiplication_Calculator.vhd Line: 18
     Info (12023): Found entity 1: Multiplication_Calculator File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Multiplication_Calculator.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file display_controller.vhd
+    Info (12022): Found design unit 1: Display_Controller-RTL File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 27
+    Info (12023): Found entity 1: Display_Controller File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file individual_hex.vhd
+    Info (12022): Found design unit 1: Individual_HEX-RTL File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Individual_HEX.vhd Line: 19
+    Info (12023): Found entity 1: Individual_HEX File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Individual_HEX.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file operation_controller.vhd
+    Info (12022): Found design unit 1: Operation_Controller-RTL File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 26
+    Info (12023): Found entity 1: Operation_Controller File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 6
 Info (12127): Elaborating entity "Multiplication_Calculator" for the top level hierarchy
 Warning (13024): Output pins are stuck at VCC or GND
     Warning (13410): Pin "V" is stuck at GND File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Multiplication_Calculator.vhd Line: 14
@@ -315,8 +324,8 @@ Info (21057): Implemented 74 device resources after synthesis - the final resour
     Info (21059): Implemented 11 output pins
     Info (21061): Implemented 53 logic cells
 Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 3 warnings
-    Info: Peak virtual memory: 4804 megabytes
-    Info: Processing ended: Wed Oct 21 13:49:21 2026
+    Info: Peak virtual memory: 4798 megabytes
+    Info: Processing ended: Wed Oct 21 14:06:47 2026
     Info: Elapsed time: 00:00:06
     Info: Total CPU time (on all processors): 00:00:12
 

@@ -1,5 +1,5 @@
 Flow report for DigitalMiniProject
-Wed Oct 21 13:49:34 2026
+Wed Oct 21 14:06:58 2026
 Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 
 
@@ -41,7 +41,7 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Flow Summary                                                                     ;
 +------------------------------------+---------------------------------------------+
-; Flow Status                        ; Successful - Wed Oct 21 13:49:34 2026       ;
+; Flow Status                        ; Successful - Wed Oct 21 14:06:58 2026       ;
 ; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
 ; Revision Name                      ; DigitalMiniProject                          ;
 ; Top-level Entity Name              ; Multiplication_Calculator                   ;
@@ -67,7 +67,7 @@ https://fpgasoftware.intel.com/eula.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 10/21/2026 13:49:15 ;
+; Start date & time ; 10/21/2026 14:06:42 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; DigitalMiniProject  ;
 +-------------------+---------------------+
@@ -78,7 +78,7 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------+----------------------------------------+--------------------+---------------------------+-----------------------------------+
 ; Assignment Name                     ; Value                                  ; Default Value      ; Entity Name               ; Section Id                        ;
 +-------------------------------------+----------------------------------------+--------------------+---------------------------+-----------------------------------+
-; COMPILER_SIGNATURE_ID               ; 207610875124993.179256535512312        ; --                 ; --                        ; --                                ;
+; COMPILER_SIGNATURE_ID               ; 207610875124993.179256640228324        ; --                 ; --                        ; --                                ;
 ; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --                 ; --                        ; eda_board_design_timing           ;
 ; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --                 ; --                        ; eda_board_design_boundary_scan    ;
 ; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --                 ; --                        ; eda_board_design_signal_integrity ;
@@ -103,12 +103,12 @@ https://fpgasoftware.intel.com/eula.
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Synthesis ; 00:00:06     ; 1.0                     ; 4804 MB             ; 00:00:12                           ;
-; Fitter               ; 00:00:05     ; 1.0                     ; 6401 MB             ; 00:00:11                           ;
+; Analysis & Synthesis ; 00:00:06     ; 1.0                     ; 4798 MB             ; 00:00:12                           ;
+; Fitter               ; 00:00:04     ; 1.1                     ; 6400 MB             ; 00:00:10                           ;
 ; Assembler            ; 00:00:02     ; 1.0                     ; 4696 MB             ; 00:00:02                           ;
-; Timing Analyzer      ; 00:00:02     ; 1.0                     ; 4929 MB             ; 00:00:02                           ;
-; EDA Netlist Writer   ; 00:00:01     ; 1.0                     ; 4648 MB             ; 00:00:00                           ;
-; Total                ; 00:00:16     ; --                      ; --                  ; 00:00:27                           ;
+; Timing Analyzer      ; 00:00:01     ; 1.1                     ; 4953 MB             ; 00:00:01                           ;
+; EDA Netlist Writer   ; 00:00:00     ; 1.0                     ; 4647 MB             ; 00:00:00                           ;
+; Total                ; 00:00:13     ; --                      ; --                  ; 00:00:25                           ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 
