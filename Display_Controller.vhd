@@ -35,7 +35,7 @@ architecture RTL of Display_Controller is
     function digit(d : integer) return seg8 is
     begin
         case d is
-            when 0 => return "00000011";
+            when 0 => return "00000011"; --abcdefg dp
             when 1 => return "10011111";
             when 2 => return "00100101";
             when 3 => return "00001101";

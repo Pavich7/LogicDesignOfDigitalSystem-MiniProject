@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DigitalMiniProject
-Wed Oct 21 14:06:47 2026
+Wed Oct 21 14:35:04 2026
 Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 
 
@@ -14,10 +14,44 @@ Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
   6. Analysis & Synthesis Resource Usage Summary
   7. Analysis & Synthesis Resource Utilization by Entity
   8. General Register Statistics
-  9. Parameter Settings for User Entity Instance: Top-level Entity: |Multiplication_Calculator
- 10. Post-Synthesis Netlist Statistics for Top Partition
- 11. Elapsed Time Per Partition
- 12. Analysis & Synthesis Messages
+  9. Inverted Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Parameter Settings for User Entity Instance: Operation_Controller:inst1
+ 12. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Magnitude_and_Sign:U_A_MAG
+ 13. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Magnitude_and_Sign:U_B_MAG
+ 14. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB
+ 15. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV
+ 16. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_A
+ 17. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_B
+ 18. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div
+ 19. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Multiplication_Calculator:U_MULT
+ 20. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q
+ 21. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_R
+ 22. Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT
+ 23. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod5
+ 24. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div5
+ 25. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod1
+ 26. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod3
+ 27. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod7
+ 28. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div7
+ 29. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod6
+ 30. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod4
+ 31. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div1
+ 32. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod0
+ 33. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div3
+ 34. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod2
+ 35. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div4
+ 36. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div6
+ 37. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div2
+ 38. Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div0
+ 39. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT"
+ 40. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_R"
+ 41. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q"
+ 42. Port Connectivity Checks: "Operation_Controller:inst1|Multiplication_Calculator:U_MULT"
+ 43. Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB"
+ 44. Post-Synthesis Netlist Statistics for Top Partition
+ 45. Elapsed Time Per Partition
+ 46. Analysis & Synthesis Messages
 
 
 
@@ -44,16 +78,16 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +------------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Wed Oct 21 14:06:47 2026       ;
+; Analysis & Synthesis Status        ; Successful - Wed Oct 21 14:35:04 2026       ;
 ; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
 ; Revision Name                      ; DigitalMiniProject                          ;
-; Top-level Entity Name              ; Multiplication_Calculator                   ;
+; Top-level Entity Name              ; DigitalMiniProject                          ;
 ; Family                             ; MAX 10                                      ;
-; Total logic elements               ; 53                                          ;
-;     Total combinational functions  ; 53                                          ;
-;     Dedicated logic registers      ; 0                                           ;
-; Total registers                    ; 0                                           ;
-; Total pins                         ; 21                                          ;
+; Total logic elements               ; 4,085                                       ;
+;     Total combinational functions  ; 4,040                                       ;
+;     Dedicated logic registers      ; 71                                          ;
+; Total registers                    ; 71                                          ;
+; Total pins                         ; 62                                          ;
 ; Total virtual pins                 ; 0                                           ;
 ; Total memory bits                  ; 0                                           ;
 ; Embedded Multiplier 9-bit elements ; 0                                           ;
@@ -63,90 +97,90 @@ https://fpgasoftware.intel.com/eula.
 +------------------------------------+---------------------------------------------+
 
 
-+-------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Settings                                                                                     ;
-+------------------------------------------------------------------+---------------------------+--------------------+
-; Option                                                           ; Setting                   ; Default Value      ;
-+------------------------------------------------------------------+---------------------------+--------------------+
-; Device                                                           ; 10M50DAF484C7G            ;                    ;
-; Top-level entity name                                            ; Multiplication_Calculator ; DigitalMiniProject ;
-; Family name                                                      ; MAX 10                    ; Cyclone V          ;
-; Use smart compilation                                            ; Off                       ; Off                ;
-; Enable parallel Assembler and Timing Analyzer during compilation ; On                        ; On                 ;
-; Enable compact report table                                      ; Off                       ; Off                ;
-; Restructure Multiplexers                                         ; Auto                      ; Auto               ;
-; Create Debugging Nodes for IP Cores                              ; Off                       ; Off                ;
-; Preserve fewer node names                                        ; On                        ; On                 ;
-; Intel FPGA IP Evaluation Mode                                    ; Enable                    ; Enable             ;
-; Verilog Version                                                  ; Verilog_2001              ; Verilog_2001       ;
-; VHDL Version                                                     ; VHDL_1993                 ; VHDL_1993          ;
-; State Machine Processing                                         ; Auto                      ; Auto               ;
-; Safe State Machine                                               ; Off                       ; Off                ;
-; Extract Verilog State Machines                                   ; On                        ; On                 ;
-; Extract VHDL State Machines                                      ; On                        ; On                 ;
-; Ignore Verilog initial constructs                                ; Off                       ; Off                ;
-; Iteration limit for constant Verilog loops                       ; 5000                      ; 5000               ;
-; Iteration limit for non-constant Verilog loops                   ; 250                       ; 250                ;
-; Add Pass-Through Logic to Inferred RAMs                          ; On                        ; On                 ;
-; Infer RAMs from Raw Logic                                        ; On                        ; On                 ;
-; Parallel Synthesis                                               ; On                        ; On                 ;
-; DSP Block Balancing                                              ; Auto                      ; Auto               ;
-; NOT Gate Push-Back                                               ; On                        ; On                 ;
-; Power-Up Don't Care                                              ; On                        ; On                 ;
-; Remove Redundant Logic Cells                                     ; Off                       ; Off                ;
-; Remove Duplicate Registers                                       ; On                        ; On                 ;
-; Ignore CARRY Buffers                                             ; Off                       ; Off                ;
-; Ignore CASCADE Buffers                                           ; Off                       ; Off                ;
-; Ignore GLOBAL Buffers                                            ; Off                       ; Off                ;
-; Ignore ROW GLOBAL Buffers                                        ; Off                       ; Off                ;
-; Ignore LCELL Buffers                                             ; Off                       ; Off                ;
-; Ignore SOFT Buffers                                              ; On                        ; On                 ;
-; Limit AHDL Integers to 32 Bits                                   ; Off                       ; Off                ;
-; Optimization Technique                                           ; Balanced                  ; Balanced           ;
-; Carry Chain Length                                               ; 70                        ; 70                 ;
-; Auto Carry Chains                                                ; On                        ; On                 ;
-; Auto Open-Drain Pins                                             ; On                        ; On                 ;
-; Perform WYSIWYG Primitive Resynthesis                            ; Off                       ; Off                ;
-; Auto ROM Replacement                                             ; On                        ; On                 ;
-; Auto RAM Replacement                                             ; On                        ; On                 ;
-; Auto DSP Block Replacement                                       ; On                        ; On                 ;
-; Auto Shift Register Replacement                                  ; Auto                      ; Auto               ;
-; Allow Shift Register Merging across Hierarchies                  ; Auto                      ; Auto               ;
-; Auto Clock Enable Replacement                                    ; On                        ; On                 ;
-; Strict RAM Replacement                                           ; Off                       ; Off                ;
-; Allow Synchronous Control Signals                                ; On                        ; On                 ;
-; Force Use of Synchronous Clear Signals                           ; Off                       ; Off                ;
-; Auto RAM Block Balancing                                         ; On                        ; On                 ;
-; Auto RAM to Logic Cell Conversion                                ; Off                       ; Off                ;
-; Auto Resource Sharing                                            ; Off                       ; Off                ;
-; Allow Any RAM Size For Recognition                               ; Off                       ; Off                ;
-; Allow Any ROM Size For Recognition                               ; Off                       ; Off                ;
-; Allow Any Shift Register Size For Recognition                    ; Off                       ; Off                ;
-; Use LogicLock Constraints during Resource Balancing              ; On                        ; On                 ;
-; Ignore translate_off and synthesis_off directives                ; Off                       ; Off                ;
-; Timing-Driven Synthesis                                          ; On                        ; On                 ;
-; Report Parameter Settings                                        ; On                        ; On                 ;
-; Report Source Assignments                                        ; On                        ; On                 ;
-; Report Connectivity Checks                                       ; On                        ; On                 ;
-; Ignore Maximum Fan-Out Assignments                               ; Off                       ; Off                ;
-; Synchronization Register Chain Length                            ; 2                         ; 2                  ;
-; Power Optimization During Synthesis                              ; Normal compilation        ; Normal compilation ;
-; HDL message level                                                ; Level2                    ; Level2             ;
-; Suppress Register Optimization Related Messages                  ; Off                       ; Off                ;
-; Number of Removed Registers Reported in Synthesis Report         ; 5000                      ; 5000               ;
-; Number of Swept Nodes Reported in Synthesis Report               ; 5000                      ; 5000               ;
-; Number of Inverted Registers Reported in Synthesis Report        ; 100                       ; 100                ;
-; Clock MUX Protection                                             ; On                        ; On                 ;
-; Auto Gated Clock Conversion                                      ; Off                       ; Off                ;
-; Block Design Naming                                              ; Auto                      ; Auto               ;
-; SDC constraint protection                                        ; Off                       ; Off                ;
-; Synthesis Effort                                                 ; Auto                      ; Auto               ;
-; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                        ; On                 ;
-; Pre-Mapping Resynthesis Optimization                             ; Off                       ; Off                ;
-; Analysis & Synthesis Message Level                               ; Medium                    ; Medium             ;
-; Disable Register Merging Across Hierarchies                      ; Auto                      ; Auto               ;
-; Resource Aware Inference For Block RAM                           ; On                        ; On                 ;
-+------------------------------------------------------------------+---------------------------+--------------------+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; 10M50DAF484C7G     ;                    ;
+; Top-level entity name                                            ; DigitalMiniProject ; DigitalMiniProject ;
+; Family name                                                      ; MAX 10             ; Cyclone V          ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
 
 
 +------------------------------------------+
@@ -158,61 +192,210 @@ https://fpgasoftware.intel.com/eula.
 ; Maximum allowed            ; 14          ;
 ;                            ;             ;
 ; Average used               ; 1.00        ;
-; Maximum used               ; 1           ;
+; Maximum used               ; 14          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.0%      ;
+;     Processor 3            ;   0.0%      ;
+;     Processor 4            ;   0.0%      ;
+;     Processor 5            ;   0.0%      ;
+;     Processor 6            ;   0.0%      ;
+;     Processor 7            ;   0.0%      ;
+;     Processors 8-14        ;   0.0%      ;
 +----------------------------+-------------+
 
 
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                              ;
-+----------------------------------+-----------------+-----------------+------------------------------------------------------------------------------------+---------+
-; File Name with User-Entered Path ; Used in Netlist ; File Type       ; File Name with Absolute Path                                                       ; Library ;
-+----------------------------------+-----------------+-----------------+------------------------------------------------------------------------------------+---------+
-; Multiplication_Calculator.vhd    ; yes             ; User VHDL File  ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Multiplication_Calculator.vhd ;         ;
-+----------------------------------+-----------------+-----------------+------------------------------------------------------------------------------------+---------+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                 ;
++----------------------------------+-----------------+------------------------------------+------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                          ; File Name with Absolute Path                                                       ; Library ;
++----------------------------------+-----------------+------------------------------------+------------------------------------------------------------------------------------+---------+
+; Input_State_Register.vhd         ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Input_State_Register.vhd      ;         ;
+; DigitalMiniProject.bdf           ; yes             ; User Block Diagram/Schematic File  ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/DigitalMiniProject.bdf        ;         ;
+; Full_Adder.vhd                   ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Full_Adder.vhd                ;         ;
+; Adder_Subtractor.vhd             ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Adder_Subtractor.vhd          ;         ;
+; Magnitude_and_Sign.vhd           ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Magnitude_and_Sign.vhd        ;         ;
+; Binary_Division_Top.vhd          ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Binary_Division_Top.vhd       ;         ;
+; Binary_Division.vhd              ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Binary_Division.vhd           ;         ;
+; Multiplication_Calculator.vhd    ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Multiplication_Calculator.vhd ;         ;
+; Display_Controller.vhd           ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd        ;         ;
+; Operation_Controller.vhd         ; yes             ; User VHDL File                     ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd      ;         ;
+; lpm_divide.tdf                   ; yes             ; Megafunction                       ; c:/intelfpga_lite/20.1/quartus/libraries/megafunctions/lpm_divide.tdf              ;         ;
+; abs_divider.inc                  ; yes             ; Megafunction                       ; c:/intelfpga_lite/20.1/quartus/libraries/megafunctions/abs_divider.inc             ;         ;
+; sign_div_unsign.inc              ; yes             ; Megafunction                       ; c:/intelfpga_lite/20.1/quartus/libraries/megafunctions/sign_div_unsign.inc         ;         ;
+; aglobal201.inc                   ; yes             ; Megafunction                       ; c:/intelfpga_lite/20.1/quartus/libraries/megafunctions/aglobal201.inc              ;         ;
+; db/lpm_divide_4nl.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_4nl.tdf         ;         ;
+; db/sign_div_unsign_3nh.tdf       ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_3nh.tdf    ;         ;
+; db/alt_u_div_gke.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_gke.tdf          ;         ;
+; db/add_sub_t3c.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_t3c.tdf            ;         ;
+; db/add_sub_u3c.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_u3c.tdf            ;         ;
+; db/lpm_divide_jtl.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_jtl.tdf         ;         ;
+; db/sign_div_unsign_llh.tdf       ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_llh.tdf    ;         ;
+; db/alt_u_div_khe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_khe.tdf          ;         ;
+; db/lpm_divide_u4o.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_u4o.tdf         ;         ;
+; db/abs_divider_0dg.tdf           ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_0dg.tdf        ;         ;
+; db/alt_u_div_kke.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_kke.tdf          ;         ;
+; db/lpm_abs_6b9.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_6b9.tdf            ;         ;
+; db/lpm_divide_dbo.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_dbo.tdf         ;         ;
+; db/abs_divider_ibg.tdf           ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_ibg.tdf        ;         ;
+; db/alt_u_div_ohe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_ohe.tdf          ;         ;
+; db/lpm_abs_o99.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_o99.tdf            ;         ;
+; db/lpm_divide_gbo.tdf            ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_gbo.tdf         ;         ;
+; db/abs_divider_lbg.tdf           ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_lbg.tdf        ;         ;
+; db/alt_u_div_uhe.tdf             ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_uhe.tdf          ;         ;
+; db/lpm_abs_r99.tdf               ; yes             ; Auto-Generated Megafunction        ; C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_r99.tdf            ;         ;
++----------------------------------+-----------------+------------------------------------+------------------------------------------------------------------------------------+---------+
 
 
-+----------------------------------------------------------+
-; Analysis & Synthesis Resource Usage Summary              ;
-+---------------------------------------------+------------+
-; Resource                                    ; Usage      ;
-+---------------------------------------------+------------+
-; Estimated Total logic elements              ; 53         ;
-;                                             ;            ;
-; Total combinational functions               ; 53         ;
-; Logic element usage by number of LUT inputs ;            ;
-;     -- 4 input functions                    ; 8          ;
-;     -- 3 input functions                    ; 30         ;
-;     -- <=2 input functions                  ; 15         ;
-;                                             ;            ;
-; Logic elements by mode                      ;            ;
-;     -- normal mode                          ; 33         ;
-;     -- arithmetic mode                      ; 20         ;
-;                                             ;            ;
-; Total registers                             ; 0          ;
-;     -- Dedicated logic registers            ; 0          ;
-;     -- I/O registers                        ; 0          ;
-;                                             ;            ;
-; I/O pins                                    ; 21         ;
-;                                             ;            ;
-; Embedded Multiplier 9-bit elements          ; 0          ;
-;                                             ;            ;
-; Maximum fan-out node                        ; Y[0]~input ;
-; Maximum fan-out                             ; 9          ;
-; Total fan-out                               ; 175        ;
-; Average fan-out                             ; 1.84       ;
-+---------------------------------------------+------------+
++---------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary             ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimated Total logic elements              ; 4,085     ;
+;                                             ;           ;
+; Total combinational functions               ; 4040      ;
+; Logic element usage by number of LUT inputs ;           ;
+;     -- 4 input functions                    ; 1308      ;
+;     -- 3 input functions                    ; 1346      ;
+;     -- <=2 input functions                  ; 1386      ;
+;                                             ;           ;
+; Logic elements by mode                      ;           ;
+;     -- normal mode                          ; 2737      ;
+;     -- arithmetic mode                      ; 1303      ;
+;                                             ;           ;
+; Total registers                             ; 71        ;
+;     -- Dedicated logic registers            ; 71        ;
+;     -- I/O registers                        ; 0         ;
+;                                             ;           ;
+; I/O pins                                    ; 62        ;
+;                                             ;           ;
+; Embedded Multiplier 9-bit elements          ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; CLK~input ;
+; Maximum fan-out                             ; 71        ;
+; Total fan-out                               ; 12140     ;
+; Average fan-out                             ; 2.87      ;
++---------------------------------------------+-----------+
 
 
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                     ;
-+----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------+---------------------------+--------------+
-; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name        ; Entity Name               ; Library Name ;
-+----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------+---------------------------+--------------+
-; |Multiplication_Calculator ; 53 (53)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 21   ; 0            ; 0          ; |Multiplication_Calculator ; Multiplication_Calculator ; work         ;
-+----------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------+---------------------------+--------------+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                                                                                                        ;
++---------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
+; Compilation Hierarchy Node                  ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                                                                                                          ; Entity Name               ; Library Name ;
++---------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
+; |DigitalMiniProject                         ; 4040 (0)            ; 71 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 62   ; 0            ; 0          ; |DigitalMiniProject                                                                                                                          ; DigitalMiniProject        ; work         ;
+;    |Display_Controller:inst2|               ; 3331 (658)          ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2                                                                                                 ; Display_Controller        ; work         ;
+;       |lpm_divide:Div0|                     ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_gbo:auto_generated|    ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
+;             |abs_divider_lbg:divider|       ; 115 (12)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
+;                |alt_u_div_uhe:divider|      ; 103 (103)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div0|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider|alt_u_div_uhe:divider     ; alt_u_div_uhe             ; work         ;
+;       |lpm_divide:Div1|                     ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_dbo:auto_generated|    ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
+;             |abs_divider_ibg:divider|       ; 140 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider                           ; abs_divider_ibg           ; work         ;
+;                |alt_u_div_ohe:divider|      ; 116 (116)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div1|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider|alt_u_div_ohe:divider     ; alt_u_div_ohe             ; work         ;
+;       |lpm_divide:Div2|                     ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_gbo:auto_generated|    ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
+;             |abs_divider_lbg:divider|       ; 115 (12)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
+;                |alt_u_div_uhe:divider|      ; 103 (103)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div2|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider|alt_u_div_uhe:divider     ; alt_u_div_uhe             ; work         ;
+;       |lpm_divide:Div3|                     ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div3                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_dbo:auto_generated|    ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div3|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
+;             |abs_divider_ibg:divider|       ; 140 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div3|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider                           ; abs_divider_ibg           ; work         ;
+;                |alt_u_div_ohe:divider|      ; 116 (116)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div3|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider|alt_u_div_ohe:divider     ; alt_u_div_ohe             ; work         ;
+;       |lpm_divide:Div4|                     ; 83 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div4                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_jtl:auto_generated|    ; 83 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div4|lpm_divide_jtl:auto_generated                                                   ; lpm_divide_jtl            ; work         ;
+;             |sign_div_unsign_llh:divider|   ; 83 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div4|lpm_divide_jtl:auto_generated|sign_div_unsign_llh:divider                       ; sign_div_unsign_llh       ; work         ;
+;                |alt_u_div_khe:divider|      ; 83 (83)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div4|lpm_divide_jtl:auto_generated|sign_div_unsign_llh:divider|alt_u_div_khe:divider ; alt_u_div_khe             ; work         ;
+;       |lpm_divide:Div5|                     ; 83 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div5                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_jtl:auto_generated|    ; 83 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div5|lpm_divide_jtl:auto_generated                                                   ; lpm_divide_jtl            ; work         ;
+;             |sign_div_unsign_llh:divider|   ; 83 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div5|lpm_divide_jtl:auto_generated|sign_div_unsign_llh:divider                       ; sign_div_unsign_llh       ; work         ;
+;                |alt_u_div_khe:divider|      ; 83 (83)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div5|lpm_divide_jtl:auto_generated|sign_div_unsign_llh:divider|alt_u_div_khe:divider ; alt_u_div_khe             ; work         ;
+;       |lpm_divide:Div6|                     ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div6                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_gbo:auto_generated|    ; 115 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div6|lpm_divide_gbo:auto_generated                                                   ; lpm_divide_gbo            ; work         ;
+;             |abs_divider_lbg:divider|       ; 115 (12)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div6|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider                           ; abs_divider_lbg           ; work         ;
+;                |alt_u_div_uhe:divider|      ; 103 (103)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div6|lpm_divide_gbo:auto_generated|abs_divider_lbg:divider|alt_u_div_uhe:divider     ; alt_u_div_uhe             ; work         ;
+;       |lpm_divide:Div7|                     ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_dbo:auto_generated|    ; 140 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated                                                   ; lpm_divide_dbo            ; work         ;
+;             |abs_divider_ibg:divider|       ; 140 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider                           ; abs_divider_ibg           ; work         ;
+;                |alt_u_div_ohe:divider|      ; 116 (116)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Div7|lpm_divide_dbo:auto_generated|abs_divider_ibg:divider|alt_u_div_ohe:divider     ; alt_u_div_ohe             ; work         ;
+;       |lpm_divide:Mod0|                     ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 239 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |alt_u_div_kke:divider|      ; 204 (204)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 11 (11)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod0|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod1|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |alt_u_div_kke:divider|      ; 203 (203)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod1|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod2|                     ; 242 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 242 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 242 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |alt_u_div_kke:divider|      ; 204 (204)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod2|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod3|                     ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 241 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 241 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |alt_u_div_kke:divider|      ; 203 (203)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 14 (14)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod3|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod4|                     ; 151 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_4nl:auto_generated|    ; 151 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated                                                   ; lpm_divide_4nl            ; work         ;
+;             |sign_div_unsign_3nh:divider|   ; 151 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider                       ; sign_div_unsign_3nh       ; work         ;
+;                |alt_u_div_gke:divider|      ; 151 (151)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod4|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider|alt_u_div_gke:divider ; alt_u_div_gke             ; work         ;
+;       |lpm_divide:Mod5|                     ; 150 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_4nl:auto_generated|    ; 150 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated                                                   ; lpm_divide_4nl            ; work         ;
+;             |sign_div_unsign_3nh:divider|   ; 150 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider                       ; sign_div_unsign_3nh       ; work         ;
+;                |alt_u_div_gke:divider|      ; 150 (150)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod5|lpm_divide_4nl:auto_generated|sign_div_unsign_3nh:divider|alt_u_div_gke:divider ; alt_u_div_gke             ; work         ;
+;       |lpm_divide:Mod6|                     ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 239 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |alt_u_div_kke:divider|      ; 204 (204)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 11 (11)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod6|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;       |lpm_divide:Mod7|                     ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7                                                                                 ; lpm_divide                ; work         ;
+;          |lpm_divide_u4o:auto_generated|    ; 239 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated                                                   ; lpm_divide_u4o            ; work         ;
+;             |abs_divider_0dg:divider|       ; 239 (24)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider                           ; abs_divider_0dg           ; work         ;
+;                |alt_u_div_kke:divider|      ; 203 (203)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|alt_u_div_kke:divider     ; alt_u_div_kke             ; work         ;
+;                |lpm_abs_6b9:my_abs_num|     ; 12 (12)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Display_Controller:inst2|lpm_divide:Mod7|lpm_divide_u4o:auto_generated|abs_divider_0dg:divider|lpm_abs_6b9:my_abs_num    ; lpm_abs_6b9               ; work         ;
+;    |Input_State_Register:inst|              ; 12 (12)             ; 48 (48)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Input_State_Register:inst                                                                                                ; Input_State_Register      ; work         ;
+;    |Operation_Controller:inst1|             ; 697 (115)           ; 23 (23)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1                                                                                               ; Operation_Controller      ; work         ;
+;       |Adder_Subtractor:U_ADD_SUB|          ; 18 (1)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB                                                                    ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:0:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:0:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:1:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:1:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:2:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:2:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:3:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:3:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:4:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:4:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:5:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:5:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:6:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:6:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:7:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:7:FA                                   ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:8:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:8:FA                                   ; Full_Adder                ; work         ;
+;       |Adder_Subtractor:U_NEG_PRODUCT|      ; 4 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT                                                                ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:3:FA                               ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:4:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:4:FA                               ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:6:FA                               ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:8:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT|Full_Adder:\gen_full_adders:8:FA                               ; Full_Adder                ; work         ;
+;       |Adder_Subtractor:U_NEG_Q|            ; 9 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q                                                                      ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:3:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:4:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:4:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:5:FA| ; 3 (3)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:5:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:6:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:8:FA| ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q|Full_Adder:\gen_full_adders:8:FA                                     ; Full_Adder                ; work         ;
+;       |Adder_Subtractor:U_NEG_R|            ; 9 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R                                                                      ; Adder_Subtractor          ; work         ;
+;          |Full_Adder:\gen_full_adders:1:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:1:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:2:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:2:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:3:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:3:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:4:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:4:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:5:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:5:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:6:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:6:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:7:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:7:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:8:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:8:FA                                     ; Full_Adder                ; work         ;
+;          |Full_Adder:\gen_full_adders:9:FA| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Adder_Subtractor:U_NEG_R|Full_Adder:\gen_full_adders:9:FA                                     ; Full_Adder                ; work         ;
+;       |Binary_Division_Top:U_DIV|           ; 344 (4)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV                                                                     ; Binary_Division_Top       ; work         ;
+;          |Binary_Division:U_Div|            ; 302 (302)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div                                               ; Binary_Division           ; work         ;
+;          |Magnitude_and_Sign:U_A|           ; 19 (19)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_A                                              ; Magnitude_and_Sign        ; work         ;
+;          |Magnitude_and_Sign:U_B|           ; 19 (19)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_B                                              ; Magnitude_and_Sign        ; work         ;
+;       |Multiplication_Calculator:U_MULT|    ; 198 (198)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |DigitalMiniProject|Operation_Controller:inst1|Multiplication_Calculator:U_MULT                                                              ; Multiplication_Calculator ; work         ;
++---------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
 
@@ -221,24 +404,585 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 0     ;
-; Number of registers using Synchronous Clear  ; 0     ;
-; Number of registers using Synchronous Load   ; 0     ;
-; Number of registers using Asynchronous Clear ; 0     ;
+; Total registers                              ; 71    ;
+; Number of registers using Synchronous Clear  ; 9     ;
+; Number of registers using Synchronous Load   ; 9     ;
+; Number of registers using Asynchronous Clear ; 71    ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 0     ;
+; Number of registers using Clock Enable       ; 68    ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
 
-+-------------------------------------------------------------------------------------------+
-; Parameter Settings for User Entity Instance: Top-level Entity: |Multiplication_Calculator ;
-+----------------+-------+------------------------------------------------------------------+
-; Parameter Name ; Value ; Type                                                             ;
-+----------------+-------+------------------------------------------------------------------+
-; N              ; 5     ; Signed Integer                                                   ;
-+----------------+-------+------------------------------------------------------------------+
++--------------------------------------------------+
+; Inverted Register Statistics                     ;
++----------------------------------------+---------+
+; Inverted Register                      ; Fan out ;
++----------------------------------------+---------+
+; Operation_Controller:inst1|done_reg    ; 16      ;
+; Input_State_Register:inst|start_prev   ; 1       ;
+; Total number of inverted registers = 2 ;         ;
++----------------------------------------+---------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                                                    ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                          ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------+
+; 7:1                ; 9 bits    ; 36 LEs        ; 18 LEs               ; 18 LEs                 ; Yes        ; |DigitalMiniProject|Operation_Controller:inst1|rem_reg[2]                                           ;
+; 11:1               ; 9 bits    ; 63 LEs        ; 36 LEs               ; 27 LEs                 ; Yes        ; |DigitalMiniProject|Operation_Controller:inst1|result_reg[2]                                        ;
+; 3:1                ; 9 bits    ; 18 LEs        ; 18 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div|R[5] ;
+; 6:1                ; 3 bits    ; 12 LEs        ; 12 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux32                                                  ;
+; 11:1               ; 4 bits    ; 28 LEs        ; 20 LEs               ; 8 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux30                                                  ;
+; 11:1               ; 3 bits    ; 21 LEs        ; 18 LEs               ; 3 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux29                                                  ;
+; 12:1               ; 11 bits   ; 88 LEs        ; 66 LEs               ; 22 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux40                                                  ;
+; 15:1               ; 6 bits    ; 60 LEs        ; 48 LEs               ; 12 LEs                 ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux19                                                  ;
+; 15:1               ; 2 bits    ; 20 LEs        ; 16 LEs               ; 4 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux10                                                  ;
+; 13:1               ; 4 bits    ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; No         ; |DigitalMiniProject|Display_Controller:inst2|Mux12                                                  ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1 ;
++----------------+-------+------------------------------------------------+
+; Parameter Name ; Value ; Type                                           ;
++----------------+-------+------------------------------------------------+
+; n              ; 10    ; Signed Integer                                 ;
++----------------+-------+------------------------------------------------+
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Magnitude_and_Sign:U_A_MAG ;
++----------------+-------+---------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                      ;
++----------------+-------+---------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                            ;
++----------------+-------+---------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Magnitude_and_Sign:U_B_MAG ;
++----------------+-------+---------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                      ;
++----------------+-------+---------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                            ;
++----------------+-------+---------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB ;
++----------------+-------+---------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                      ;
++----------------+-------+---------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                            ;
++----------------+-------+---------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV ;
++----------------+-------+--------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                     ;
++----------------+-------+--------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                           ;
++----------------+-------+--------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_A ;
++----------------+-------+-------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                                            ;
++----------------+-------+-------------------------------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                                                  ;
++----------------+-------+-------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV|Magnitude_and_Sign:U_B ;
++----------------+-------+-------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                                            ;
++----------------+-------+-------------------------------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                                                  ;
++----------------+-------+-------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div ;
++----------------+-------+------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                                           ;
++----------------+-------+------------------------------------------------------------------------------------------------+
+; width          ; 10    ; Signed Integer                                                                                 ;
++----------------+-------+------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Multiplication_Calculator:U_MULT ;
++----------------+-------+---------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                            ;
++----------------+-------+---------------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                                  ;
++----------------+-------+---------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q ;
++----------------+-------+-------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                    ;
++----------------+-------+-------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                          ;
++----------------+-------+-------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_R ;
++----------------+-------+-------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                    ;
++----------------+-------+-------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                          ;
++----------------+-------+-------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT ;
++----------------+-------+-------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                          ;
++----------------+-------+-------------------------------------------------------------------------------+
+; n              ; 10    ; Signed Integer                                                                ;
++----------------+-------+-------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod5 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 11             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_4nl ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div5 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 4              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_jtl ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod1 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod3 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod7 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div7 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 5              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_dbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod6 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod4 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 11             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_4nl ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div1 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 5              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_dbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod0 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div3 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 5              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_dbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Mod2 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 12             ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_u4o ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div4 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 11             ; Untyped                                         ;
+; LPM_WIDTHD             ; 4              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; UNSIGNED       ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; TRUE           ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_jtl ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div6 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 8              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_gbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div2 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 8              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_gbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: Display_Controller:inst2|lpm_divide:Div0 ;
++------------------------+----------------+-------------------------------------------------+
+; Parameter Name         ; Value          ; Type                                            ;
++------------------------+----------------+-------------------------------------------------+
+; LPM_WIDTHN             ; 12             ; Untyped                                         ;
+; LPM_WIDTHD             ; 8              ; Untyped                                         ;
+; LPM_NREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_DREPRESENTATION    ; SIGNED         ; Untyped                                         ;
+; LPM_PIPELINE           ; 0              ; Untyped                                         ;
+; LPM_REMAINDERPOSITIVE  ; FALSE          ; Untyped                                         ;
+; MAXIMIZE_SPEED         ; 5              ; Untyped                                         ;
+; CBXI_PARAMETER         ; lpm_divide_gbo ; Untyped                                         ;
+; CARRY_CHAIN            ; MANUAL         ; Untyped                                         ;
+; OPTIMIZE_FOR_SPEED     ; 5              ; Untyped                                         ;
+; AUTO_CARRY_CHAINS      ; ON             ; AUTO_CARRY                                      ;
+; IGNORE_CARRY_BUFFERS   ; OFF            ; IGNORE_CARRY                                    ;
+; AUTO_CASCADE_CHAINS    ; ON             ; AUTO_CASCADE                                    ;
+; IGNORE_CASCADE_BUFFERS ; OFF            ; IGNORE_CASCADE                                  ;
++------------------------+----------------+-------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_PRODUCT"                          ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; a    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; m    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; v    ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_R"                                ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; a    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; m    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; v    ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_NEG_Q"                                ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; a    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; m    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; v    ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Operation_Controller:inst1|Multiplication_Calculator:U_MULT"                        ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; v    ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB"                              ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
 
 
 +-----------------------------------------------------+
@@ -246,19 +990,25 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; boundary_port         ; 21                          ;
-; cycloneiii_lcell_comb ; 54                          ;
-;     arith             ; 20                          ;
-;         2 data inputs ; 1                           ;
-;         3 data inputs ; 19                          ;
-;     normal            ; 34                          ;
-;         0 data inputs ; 5                           ;
-;         2 data inputs ; 10                          ;
-;         3 data inputs ; 11                          ;
-;         4 data inputs ; 8                           ;
+; boundary_port         ; 62                          ;
+; cycloneiii_ff         ; 71                          ;
+;     CLR               ; 3                           ;
+;     ENA CLR           ; 59                          ;
+;     ENA CLR SCLR SLD  ; 9                           ;
+; cycloneiii_lcell_comb ; 4043                        ;
+;     arith             ; 1303                        ;
+;         1 data inputs ; 28                          ;
+;         2 data inputs ; 217                         ;
+;         3 data inputs ; 1058                        ;
+;     normal            ; 2740                        ;
+;         0 data inputs ; 139                         ;
+;         1 data inputs ; 15                          ;
+;         2 data inputs ; 990                         ;
+;         3 data inputs ; 288                         ;
+;         4 data inputs ; 1308                        ;
 ;                       ;                             ;
-; Max LUT depth         ; 9.80                        ;
-; Average LUT depth     ; 8.93                        ;
+; Max LUT depth         ; 67.90                       ;
+; Average LUT depth     ; 43.67                       ;
 +-----------------------+-----------------------------+
 
 
@@ -267,7 +1017,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:00     ;
+; Top            ; 00:00:03     ;
 +----------------+--------------+
 
 
@@ -277,7 +1027,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
-    Info: Processing started: Wed Oct 21 14:06:41 2026
+    Info: Processing started: Wed Oct 21 14:34:55 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DigitalMiniProject -c DigitalMiniProject
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 14 of the 14 processors detected
@@ -313,20 +1063,134 @@ Info (12021): Found 2 design units, including 1 entities, in source file individ
 Info (12021): Found 2 design units, including 1 entities, in source file operation_controller.vhd
     Info (12022): Found design unit 1: Operation_Controller-RTL File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 26
     Info (12023): Found entity 1: Operation_Controller File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 6
-Info (12127): Elaborating entity "Multiplication_Calculator" for the top level hierarchy
+Info (12127): Elaborating entity "DigitalMiniProject" for the top level hierarchy
+Info (12128): Elaborating entity "Operation_Controller" for hierarchy "Operation_Controller:inst1"
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(41): object "ADD_SUB_COUT" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 41
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(54): object "MULT_V" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 54
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(61): object "UNUSED_VQ" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 61
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(61): object "UNUSED_VR" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 61
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(61): object "UNUSED_VP" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 61
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(64): object "UNUSED_CQ" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 64
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(64): object "UNUSED_CR" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 64
+Warning (10036): Verilog HDL or VHDL warning at Operation_Controller.vhd(64): object "UNUSED_CP" assigned a value but never read File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 64
+Info (12128): Elaborating entity "Magnitude_and_Sign" for hierarchy "Operation_Controller:inst1|Magnitude_and_Sign:U_A_MAG" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 89
+Info (12128): Elaborating entity "Adder_Subtractor" for hierarchy "Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 117
+Info (12128): Elaborating entity "Full_Adder" for hierarchy "Operation_Controller:inst1|Adder_Subtractor:U_ADD_SUB|Full_Adder:\gen_full_adders:0:FA" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Adder_Subtractor.vhd Line: 29
+Info (12128): Elaborating entity "Binary_Division_Top" for hierarchy "Operation_Controller:inst1|Binary_Division_Top:U_DIV" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 136
+Info (12128): Elaborating entity "Binary_Division" for hierarchy "Operation_Controller:inst1|Binary_Division_Top:U_DIV|Binary_Division:U_Div" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Binary_Division_Top.vhd Line: 55
+Info (12128): Elaborating entity "Multiplication_Calculator" for hierarchy "Operation_Controller:inst1|Multiplication_Calculator:U_MULT" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 155
+Info (12128): Elaborating entity "Input_State_Register" for hierarchy "Input_State_Register:inst"
+Info (12128): Elaborating entity "Display_Controller" for hierarchy "Display_Controller:inst2"
+Info (278001): Inferred 16 megafunctions from design logic
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 211
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod1" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 98
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod3" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 164
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 227
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 226
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 226
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod4" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 207
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div1" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 97
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod0" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 97
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div3" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 163
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Mod2" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 163
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div4" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 206
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div2" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 162
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Display_Controller:inst2|Div0" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 96
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Mod5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 211
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Mod5" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 211
+    Info (12134): Parameter "LPM_WIDTHN" = "11"
+    Info (12134): Parameter "LPM_WIDTHD" = "11"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_4nl.tdf
+    Info (12023): Found entity 1: lpm_divide_4nl File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_4nl.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_3nh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_3nh File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_3nh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_gke.tdf
+    Info (12023): Found entity 1: alt_u_div_gke File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_gke.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_t3c.tdf
+    Info (12023): Found entity 1: add_sub_t3c File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_t3c.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_u3c.tdf
+    Info (12023): Found entity 1: add_sub_u3c File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/add_sub_u3c.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div5" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div5" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 210
+    Info (12134): Parameter "LPM_WIDTHN" = "11"
+    Info (12134): Parameter "LPM_WIDTHD" = "4"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_jtl.tdf
+    Info (12023): Found entity 1: lpm_divide_jtl File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_jtl.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_llh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_llh File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/sign_div_unsign_llh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_khe.tdf
+    Info (12023): Found entity 1: alt_u_div_khe File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_khe.tdf Line: 27
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Mod1" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 98
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Mod1" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 98
+    Info (12134): Parameter "LPM_WIDTHN" = "12"
+    Info (12134): Parameter "LPM_WIDTHD" = "12"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "LPM_HINT" = "LPM_REMAINDERPOSITIVE=FALSE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_u4o.tdf
+    Info (12023): Found entity 1: lpm_divide_u4o File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_u4o.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/abs_divider_0dg.tdf
+    Info (12023): Found entity 1: abs_divider_0dg File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_0dg.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_kke.tdf
+    Info (12023): Found entity 1: alt_u_div_kke File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_kke.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_abs_6b9.tdf
+    Info (12023): Found entity 1: lpm_abs_6b9 File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_6b9.tdf Line: 25
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div7" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 226
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div7" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 226
+    Info (12134): Parameter "LPM_WIDTHN" = "12"
+    Info (12134): Parameter "LPM_WIDTHD" = "5"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "LPM_HINT" = "LPM_REMAINDERPOSITIVE=FALSE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_dbo.tdf
+    Info (12023): Found entity 1: lpm_divide_dbo File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_dbo.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/abs_divider_ibg.tdf
+    Info (12023): Found entity 1: abs_divider_ibg File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_ibg.tdf Line: 29
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_ohe.tdf
+    Info (12023): Found entity 1: alt_u_div_ohe File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_ohe.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_abs_o99.tdf
+    Info (12023): Found entity 1: lpm_abs_o99 File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_o99.tdf Line: 25
+Info (12130): Elaborated megafunction instantiation "Display_Controller:inst2|lpm_divide:Div6" File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
+Info (12133): Instantiated megafunction "Display_Controller:inst2|lpm_divide:Div6" with the following parameter: File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Display_Controller.vhd Line: 225
+    Info (12134): Parameter "LPM_WIDTHN" = "12"
+    Info (12134): Parameter "LPM_WIDTHD" = "8"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "LPM_HINT" = "LPM_REMAINDERPOSITIVE=FALSE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_gbo.tdf
+    Info (12023): Found entity 1: lpm_divide_gbo File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_divide_gbo.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/abs_divider_lbg.tdf
+    Info (12023): Found entity 1: abs_divider_lbg File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/abs_divider_lbg.tdf Line: 29
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_uhe.tdf
+    Info (12023): Found entity 1: alt_u_div_uhe File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/alt_u_div_uhe.tdf Line: 27
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_abs_r99.tdf
+    Info (12023): Found entity 1: lpm_abs_r99 File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/db/lpm_abs_r99.tdf Line: 25
+Info (13014): Ignored 123 buffer(s)
+    Info (13016): Ignored 123 CARRY_SUM buffer(s)
+Info (13000): Registers with preset signals will power-up high File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Operation_Controller.vhd Line: 229
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
 Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "V" is stuck at GND File: C:/Users/User/LogicDesignOfDigitalSystem-MiniProject/Multiplication_Calculator.vhd Line: 14
+    Warning (13410): Pin "HEX0[0]" is stuck at VCC
+    Warning (13410): Pin "HEX3[0]" is stuck at VCC
+    Warning (13410): Pin "HEX4[0]" is stuck at VCC
+    Warning (13410): Pin "HEX5[4]" is stuck at VCC
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 74 device resources after synthesis - the final resource count might be different
-    Info (21058): Implemented 10 input pins
-    Info (21059): Implemented 11 output pins
-    Info (21061): Implemented 53 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 3 warnings
-    Info: Peak virtual memory: 4798 megabytes
-    Info: Processing ended: Wed Oct 21 14:06:47 2026
-    Info: Elapsed time: 00:00:06
-    Info: Total CPU time (on all processors): 00:00:12
+Info (21057): Implemented 4157 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 13 input pins
+    Info (21059): Implemented 49 output pins
+    Info (21061): Implemented 4095 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 14 warnings
+    Info: Peak virtual memory: 4893 megabytes
+    Info: Processing ended: Wed Oct 21 14:35:04 2026
+    Info: Elapsed time: 00:00:09
+    Info: Total CPU time (on all processors): 00:00:17
 
 

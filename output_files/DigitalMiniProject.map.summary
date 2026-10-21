@@ -1,13 +1,13 @@
-Analysis & Synthesis Status : Successful - Wed Oct 21 14:06:47 2026
+Analysis & Synthesis Status : Successful - Wed Oct 21 14:35:04 2026
 Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 Revision Name : DigitalMiniProject
-Top-level Entity Name : Multiplication_Calculator
+Top-level Entity Name : DigitalMiniProject
 Family : MAX 10
-Total logic elements : 53
-    Total combinational functions : 53
-    Dedicated logic registers : 0
-Total registers : 0
-Total pins : 21
+Total logic elements : 4,085
+    Total combinational functions : 4,040
+    Dedicated logic registers : 71
+Total registers : 71
+Total pins : 62
 Total virtual pins : 0
 Total memory bits : 0
 Embedded Multiplier 9-bit elements : 0
